@@ -1,0 +1,130 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/Volumes/developer101/code/vnstock/backend",
+  "unit": "app/domains/simulation/domain/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "simulation-domain-rs",
+  "exports": [
+    {
+      "name": "derivative_pnl",
+      "file": "app/domains/simulation/domain/models.py",
+      "line": 206,
+      "params": [
+        {
+          "name": "entry_price",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "exit_price",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "quantity",
+          "ts_type": "int",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "side",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "PositionSide.LONG"
+        },
+        {
+          "name": "multiplier",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "DERIVATIVE_MULTIPLIER"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "round_money",
+      "file": "app/domains/simulation/domain/models.py",
+      "line": 224,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "SimulationError",
+      "file": "app/domains/simulation/domain/exceptions.py",
+      "line": 4,
+      "reason": "class: inherits from Exception"
+    },
+    {
+      "name": "Portfolio",
+      "file": "app/domains/simulation/domain/models.py",
+      "line": 28,
+      "reason": "class: inherits from AwareSQLModel, table=True, public class attribute `cash_balance`, public class attribute `created_at`, public class attribute `equity`, public class attribute `id`, public class attribute `initial_balance`, public class attribute `margin_used`, public class attribute `name`, public class attribute `orders`, public class attribute `positions`, public class attribute `trades`, public class attribute `updated_at`, public class attribute `user_id`"
+    },
+    {
+      "name": "Order",
+      "file": "app/domains/simulation/domain/models.py",
+      "line": 60,
+      "reason": "class: inherits from AwareSQLModel, table=True, public class attribute `created_at`, public class attribute `fee`, public class attribute `filled_price`, public class attribute `filled_quantity`, public class attribute `id`, public class attribute `order_type`, public class attribute `portfolio_id`, public class attribute `portfolio`, public class attribute `price`, public class attribute `quantity`, public class attribute `reject_reason`, public class attribute `side`, public class attribute `source_signal_id`, public class attribute `status`, public class attribute `stop_price`, public class attribute `symbol`, public class attribute `tax`, public class attribute `updated_at`"
+    },
+    {
+      "name": "Position",
+      "file": "app/domains/simulation/domain/models.py",
+      "line": 100,
+      "reason": "class: inherits from AwareSQLModel, table=True, public class attribute `created_at`, public class attribute `current_price`, public class attribute `entry_price`, public class attribute `id`, public class attribute `margin_required`, public class attribute `portfolio_id`, public class attribute `portfolio`, public class attribute `quantity`, public class attribute `realized_pnl`, public class attribute `settlement_date`, public class attribute `side`, public class attribute `status`, public class attribute `symbol`, public class attribute `unrealized_pnl`, public class attribute `updated_at`"
+    },
+    {
+      "name": "Trade",
+      "file": "app/domains/simulation/domain/models.py",
+      "line": 137,
+      "reason": "class: inherits from AwareSQLModel, table=True, public class attribute `executed_at`, public class attribute `fee`, public class attribute `id`, public class attribute `order_id`, public class attribute `portfolio_id`, public class attribute `portfolio`, public class attribute `price`, public class attribute `quantity`, public class attribute `realized_pnl`, public class attribute `side`, public class attribute `symbol`, public class attribute `tax`"
+    },
+    {
+      "name": "EquitySettlementLedger",
+      "file": "app/domains/simulation/domain/models.py",
+      "line": 171,
+      "reason": "class: inherits from AwareSQLModel, table=True, public class attribute `bought_at`, public class attribute `created_at`, public class attribute `id`, public class attribute `portfolio_id`, public class attribute `price`, public class attribute `quantity`, public class attribute `settlement_due`, public class attribute `side`, public class attribute `status`, public class attribute `symbol`"
+    },
+    {
+      "name": "SettlementStatus",
+      "file": "app/domains/simulation/domain/settlement.py",
+      "line": 93,
+      "reason": "class: inherits from StrEnum, public class attribute `PENDING`, public class attribute `SETTLED`"
+    },
+    {
+      "name": "SettlementService",
+      "file": "app/domains/simulation/domain/settlement.py",
+      "line": 98,
+      "reason": "class: `@classmethod` method `calculate_purchasing_power`, `@classmethod` method `calculate_settlement_date`, `@classmethod` method `evaluate_settlement_status`, `@classmethod` method `get_next_trading_day`, `@classmethod` method `get_settlement_exact_time`, `@classmethod` method `is_trading_day`"
+    },
+    {
+      "name": "VietnamHolidayCalendar",
+      "file": "app/domains/simulation/domain/settlement.py",
+      "line": 186,
+      "reason": "class: `@classmethod` method `is_holiday`"
+    }
+  ],
+  "end_state": "replace"
+}

@@ -1,0 +1,1 @@
+{"fn": "derivative_pnl", "args": [1, 2, -1, "\u65e5\u672c\u8a9e\u306e\u30c6\u30ad\u30b9\u30c8", 0], "actual": {"ok": {"$num": "-0"}}, "reason": "Python int arithmetic (2-1)*(-1)*0 yields int 0 -> +0.0, whereas Rust f64 yields -0.0."}

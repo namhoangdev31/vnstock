@@ -11,3 +11,14 @@ node_modules/
 .idea/
 /out/
 dist/
+build/
+
+# Rust build artifacts & binaries
+**/target/
+*.rs.bk
+*.rlib
+*.rmeta
+*.so
+*.dylib
+*.dll
+*.pdb

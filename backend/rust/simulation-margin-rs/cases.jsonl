@@ -1,0 +1,1123 @@
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 3.0, {"$undefined": true}], "ok": {"$float": "4.703919738795936e+23"}}
+{"fn": "calculate_required_margin", "args": [42, 1000000.0, 100.0], "ok": {"$float": "420000000000000.0"}}
+{"fn": "calculate_required_margin", "args": [42, 9007199254740992.0, 1000000], "ok": {"$float": "3.7830236869912166e+28"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 1.0, 1.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, 0.5, {"$num": "-Infinity"}], "ok": {"$num": "-Infinity"}}
+{"fn": "calculate_required_margin", "args": [1, 100.0, 0.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, -2.5, {"$num": "NaN"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2, {"$num": "Infinity"}, 9007199254740992.0], "ok": {"$num": "Infinity"}}
+{"fn": "calculate_required_margin", "args": [42, 10.0, 2147483648.0], "ok": {"$float": "9.0194313216e+16"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 2147483648.0, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [0, 42], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 2147483648.0, {"$num": "-Infinity"}], "ok": {"$num": "-Infinity"}}
+{"fn": "calculate_required_margin", "args": [2147483647, -2.5, 1000.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, {"$num": "-Infinity"}, 10.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [1, {"$num": "-0"}, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, {"$num": "NaN"}, 1000000.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, {"$num": "NaN"}, 1000000.0], "ok": {"$num": "NaN"}}
+{"fn": "calculate_required_margin", "args": [-1, {"$num": "-Infinity"}, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 1000, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "calculate_required_margin", "args": [2, {"$num": "Infinity"}, 0.5], "ok": {"$num": "Infinity"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, -2.5, -1.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [0, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, 10, 1000000], "ok": {"$float": "100000000000000.0"}}
+{"fn": "calculate_required_margin", "args": [2, 0.0, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, 0.5], "ok": {"$float": "357000.0"}}
+{"fn": "calculate_required_margin", "args": [0, -2.5, 9007199254740992.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 3, 0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, {"$num": "NaN"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, 0.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [7, 42.0, {"$undefined": true}], "ok": {"$float": "4998000.0"}}
+{"fn": "calculate_required_margin", "args": [1, {"$num": "-0"}, 0.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "Infinity"}, {"$num": "-Infinity"}], "ok": {"$num": "-Infinity"}}
+{"fn": "calculate_required_margin", "args": [2, 10.0, 2147483648.0], "ok": {"$float": "4294967296000000.0"}}
+{"fn": "calculate_required_margin", "args": [7, -2.5, 0.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, {"$num": "-Infinity"}, -1], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 10.0, {"$num": "-0"}], "ok": {"$num": "-0"}}
+{"fn": "calculate_required_margin", "args": [-100, {"$num": "Infinity"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, 1000.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, {"$num": "NaN"}, {"$undefined": true}], "ok": {"$num": "NaN"}}
+{"fn": "calculate_required_margin", "args": [42, -1.0, -2.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 10.0, 0.5], "ok": {"$float": "4.611686018427388e+24"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, -2.5, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, -1, 1], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, -1.0, 42.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, 10.0, 1.0], "ok": {"$float": "100000000.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, {"$num": "NaN"}, -1.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [7, 42, 3], "ok": {"$float": "88200000.0"}}
+{"fn": "calculate_required_margin", "args": [255, 42.0], "ok": {"$float": "182070000.0"}}
+{"fn": "calculate_required_margin", "args": [0, 0.5, 42.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, 0.5, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, {"$num": "-0"}, 1], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, -1.0, 42.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, -2.5, 1000.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [0, -1.0, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 0, 0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, 1000.0, 0.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [1, 1000.0], "ok": {"$float": "17000000.0"}}
+{"fn": "calculate_required_margin", "args": [100, -1.0, {"$num": "NaN"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [7, 3], "ok": {"$float": "357000.0"}}
+{"fn": "calculate_required_margin", "args": [100, 0.0, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, 1000000.0, 2.0], "ok": {"$float": "20000000000000.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 3.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "calculate_required_margin", "args": [-100, 2, 2147483648], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [7, 1.0], "ok": 119000.00000000001}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, -1.0, 100.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [7, -2.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2, 0.5], "ok": {"$float": "17000.0"}}
+{"fn": "calculate_required_margin", "args": [0, {"$num": "-Infinity"}, 10.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [1, 2147483648.0, {"$num": "-Infinity"}], "ok": {"$num": "-Infinity"}}
+{"fn": "calculate_required_margin", "args": [42, 2.0, {"$undefined": true}], "ok": {"$float": "1428000.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 0.5, -2.5], "ok": {"$float": "-268435455875000.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 1000000.0, {"$undefined": true}], "ok": {"$float": "3.6507221999000003e+19"}}
+{"fn": "calculate_required_margin", "args": [7, 1000.0, {"$num": "-Infinity"}], "ok": {"$num": "-Infinity"}}
+{"fn": "calculate_required_margin", "args": [-1, -1.0, 1000000.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [1, {"$num": "-Infinity"}, 2147483648], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, 2.0], "ok": {"$float": "1428000.0"}}
+{"fn": "calculate_required_margin", "args": [0, 3.0, 42.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, -2.5, 2147483648.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, {"$num": "-0"}, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 100.0, {"$undefined": true}], "ok": {"$float": "1.567973246265312e+25"}}
+{"fn": "calculate_required_margin", "args": [-100, {"$num": "-0"}, {"$num": "NaN"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 2147483648.0, 42.0], "ok": {"$float": "2.299954987008e+18"}}
+{"fn": "calculate_required_margin", "args": [1, {"$num": "NaN"}, 100], "ok": {"$num": "NaN"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 42.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 10.0], "ok": {"$float": "1.567973246265312e+24"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, {"$num": "-Infinity"}, 2147483648.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, 1000], "ok": {"$float": "714000000.0"}}
+{"fn": "calculate_required_margin", "args": [100, 9007199254740992.0, 1000000.0], "ok": {"$float": "9.007199254740992e+28"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-0"}, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, {"$num": "-Infinity"}, 1000.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 42, 1000], "ok": {"$float": "3.873816255479006e+28"}}
+{"fn": "calculate_required_margin", "args": [1, 0.0, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [1, 1000000.0, 3.0], "ok": {"$float": "300000000000.0"}}
+{"fn": "calculate_required_margin", "args": [-1, 1000000.0, {"$num": "NaN"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 1, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, -2.5, 0.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 10.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 9007199254740992.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 3, {"$num": "-0"}], "ok": {"$num": "-0"}}
+{"fn": "calculate_required_margin", "args": [2, 10.0, 10.0], "ok": {"$float": "20000000.0"}}
+{"fn": "calculate_required_margin", "args": [7, 2.0, 1000000.0], "ok": {"$float": "1400000000000.0"}}
+{"fn": "calculate_required_margin", "args": [-100, 100.0, 0.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2, 1000000, {"$num": "-0"}], "ok": {"$num": "-0"}}
+{"fn": "calculate_required_margin", "args": [42, 1000000.0, {"$num": "Infinity"}], "ok": {"$num": "Infinity"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, -1.0, 2.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, 1000000.0, {"$num": "-0"}], "ok": {"$num": "-0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 1000000, 10], "ok": {"$float": "9.223372036854776e+30"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-0"}, 2.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 3.0], "ok": 109521665997000.02}
+{"fn": "calculate_required_margin", "args": [2147483647, 3.0, 9007199254740992.0], "ok": {"$float": "5.80284393144806e+30"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 2147483648, 2], "ok": {"$float": "9.223372032559809e+23"}}
+{"fn": "calculate_required_margin", "args": [2, 1000000.0, 42.0], "ok": {"$float": "8400000000000.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 1000.0, 1000.0], "ok": {"$float": "9.223372036854776e+29"}}
+{"fn": "calculate_required_margin", "args": [2, -2.5, {"$num": "NaN"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 0.5, -2.5], "ok": {"$float": "-1.152921504606847e+24"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, -1.0, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 10.0, 9007199254740992.0], "ok": {"$float": "2.296835809958953e+24"}}
+{"fn": "calculate_required_margin", "args": [-100, {"$num": "-0"}, 0.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, 2, 10], "ok": {"$float": "84000000.0"}}
+{"fn": "calculate_required_margin", "args": [1, {"$num": "-Infinity"}, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 1.0, {"$undefined": true}], "ok": {"$float": "4335000.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, -1.0, 1.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, 1, 1000], "ok": {"$float": "4200000000.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 100.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 0.5], "ok": {"$float": "18253610999500.0"}}
+{"fn": "calculate_required_margin", "args": [42, 1000.0, 1.0], "ok": {"$float": "4200000000.0"}}
+{"fn": "calculate_required_margin", "args": [7, 0, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [7, 9007199254740992.0, {"$undefined": true}], "ok": {"$float": "1.0718567113141782e+21"}}
+{"fn": "calculate_required_margin", "args": [7, 2147483648.0, {"$num": "-0"}], "ok": {"$num": "-0"}}
+{"fn": "calculate_required_margin", "args": [2, {"$num": "-0"}, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, {"$num": "NaN"}, 1000000], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 42.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 100.0], "ok": 3650722199900000.5}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 1000000.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "calculate_required_margin", "args": [-100, 2147483648, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 2.0, 100.0], "ok": {"$float": "4.294967294e+16"}}
+{"fn": "calculate_required_margin", "args": [2, {"$num": "-0"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 1000000.0, 42.0], "ok": {"$float": "3.873816255479006e+31"}}
+{"fn": "calculate_required_margin", "args": [2, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2, {"$num": "-0"}, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 1.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 2147483648.0, 42.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, 3, -2.5], "ok": {"$float": "-75000000.0"}}
+{"fn": "calculate_required_margin", "args": [1, -2.5, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, -2.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2, 1000000.0, {"$undefined": true}], "ok": 34000000000.000004}
+{"fn": "calculate_required_margin", "args": [0, 0.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [0, -2.5, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, 42.0, 2147483648.0], "ok": {"$float": "9.0194313216e+17"}}
+{"fn": "calculate_required_margin", "args": [42, 100.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 1, -1], "ok": {"$float": "-214748364700000.0"}}
+{"fn": "calculate_required_margin", "args": [7, 1.0, 1000000.0], "ok": {"$float": "700000000000.0"}}
+{"fn": "calculate_required_margin", "args": [1, 1.0, {"$undefined": true}], "ok": {"$float": "17000.0"}}
+{"fn": "calculate_required_margin", "args": [0, 2147483648.0, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, 0.5, {"$num": "Infinity"}], "ok": {"$num": "Infinity"}}
+{"fn": "calculate_required_margin", "args": [255, 0.0, 100.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, 1.0, -1.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [100, 2.0, 100.0], "ok": {"$float": "2000000000.0"}}
+{"fn": "calculate_required_margin", "args": [1, 2147483648, 2], "ok": {"$float": "429496729600000.0"}}
+{"fn": "calculate_required_margin", "args": [255, 100.0, 0.5], "ok": {"$float": "1275000000.0"}}
+{"fn": "calculate_required_margin", "args": [0, 1000.0, 42.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, {"$num": "Infinity"}, 1000.0], "ok": {"$num": "Infinity"}}
+{"fn": "calculate_required_margin", "args": [-100, 1, 10], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483648, 0.0, 42.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 100.0, 0.5], "ok": {"$float": "1.0737418235e+16"}}
+{"fn": "calculate_required_margin", "args": [-1, {"$num": "-Infinity"}, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, 1000, 1], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, 1000.0, -1.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 1000.0, -2.5], "ok": {"$float": "-2.305843009213694e+27"}}
+{"fn": "calculate_required_margin", "args": [100, 100.0, 0.5], "ok": {"$float": "500000000.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 9007199254740992.0, 10], "ok": {"$float": "1.9342813104826868e+31"}}
+{"fn": "calculate_required_margin", "args": [2, -1.0, 1000.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [0, 1.0, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, 1000.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [7, 100, 0.5], "ok": {"$float": "35000000.0"}}
+{"fn": "calculate_required_margin", "args": [7, 2147483648.0, 0.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 0.0, 10.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [42, 42.0, {"$num": "-0"}], "ok": {"$num": "-0"}}
+{"fn": "calculate_required_margin", "args": [0, -2.5, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [255, 0.5, 1.0], "ok": {"$float": "12750000.0"}}
+{"fn": "calculate_required_margin", "args": [7, 0.5, 1.0], "ok": {"$float": "350000.0"}}
+{"fn": "calculate_required_margin", "args": [-1, {"$num": "Infinity"}, {"$num": "NaN"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, 0, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, {"$num": "-Infinity"}, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, 42.0, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-100, 10.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [1, 1000000, 9007199254740992.0], "ok": {"$float": "9.007199254740992e+26"}}
+{"fn": "calculate_required_margin", "args": [-1, 0.0, 2147483648.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 3.0, -1.0], "ok": {"$float": "-644245094100000.0"}}
+{"fn": "calculate_required_margin", "args": [-100, {"$num": "-0"}, {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [1, 1000000, 0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, 100.0], "ok": {"$float": "1.567973246265312e+25"}}
+{"fn": "calculate_required_margin", "args": [-1, 100.0, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2, 0.0, 0.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [7, 3, 0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, {"$num": "NaN"}, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2, 2147483648.0], "ok": {"$float": "73014444032000.0"}}
+{"fn": "calculate_required_margin", "args": [100, 9007199254740992.0], "ok": {"$float": "1.5312238733059688e+22"}}
+{"fn": "calculate_required_margin", "args": [0, 2147483648, 1000000], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-7, {"$num": "-Infinity"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-1, {"$num": "-Infinity"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [0, {"$num": "-Infinity"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483648, {"$num": "-Infinity"}, 3], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-2147483649, {"$num": "-Infinity"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9007199254740993, {"$num": "-Infinity"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [9223372036854775807, {"$num": "-Infinity"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [-9223372036854775808, {"$num": "-Infinity"}, 3], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, -7.5, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 0.1, 3.0], "ok": {"$float": "64424509410000.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 0.30000000000000004, 3.0], "ok": 193273528230000.06}
+{"fn": "calculate_required_margin", "args": [2147483647, 1e+21, 3], "ok": {"$float": "6.442450940999999e+35"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 1e-07, 3.0], "ok": 64424509.41}
+{"fn": "calculate_required_margin", "args": [2147483647, 5e-324, 3.0], "ok": 3.18299368496571e-309}
+{"fn": "calculate_required_margin", "args": [2147483647, 1.7976931348623157e+308, 3.0], "ok": {"$num": "Infinity"}}
+{"fn": "calculate_required_margin", "args": [2147483647, 9007199254740992.0, 3], "ok": {"$float": "5.80284393144806e+30"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-0"}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, -7.5], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, 0.1], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, 0.30000000000000004], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, 1e+21], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, 1e-07], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, 5e-324], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, 1.7976931348623157e+308], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, 9007199254740992.0], "ok": {"$float": "0.0"}}
+{"fn": "calculate_required_margin", "args": [2147483647, {"$num": "-Infinity"}, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLOa:b:c", 0, {"$num": "Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: HELLOa:b:c"}
+{"fn": "calculate_unrealized_pnl", "args": ["İstanbul  padded  ", 100, 1000.0, 1.0], "error": "SimulationError: Unknown position side: İstanbul  padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["tab\tseparated", 2147483647, 0, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: tab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 42, 42.0, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": [".leading", 42, 10.0, 3.0], "error": "SimulationError: Unknown position side: .leading"}
+{"fn": "calculate_unrealized_pnl", "args": ["ünïcödé", -1, 42.0, -1.0], "error": "SimulationError: Unknown position side: ünïcödé"}
+{"fn": "calculate_unrealized_pnl", "args": ["Hello World", 7, 0, 1000000], "error": "SimulationError: Unknown position side: Hello World"}
+{"fn": "calculate_unrealized_pnl", "args": ["line1\nline2é", 9223372036854775807, 0.0, -1.0], "error": "SimulationError: Unknown position side: line1\nline2é"}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキストa.b.c", 9223372036854775807, -2.5, 42.0], "error": "SimulationError: Unknown position side: 日本語のテキストa.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["a:b:c", -1, 9007199254740992.0, 10.0], "error": "SimulationError: Unknown position side: a:b:c"}
+{"fn": "calculate_unrealized_pnl", "args": ["ns:key.path", 2, {"$num": "NaN"}, 42], "error": "SimulationError: Unknown position side: ns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["İstanbul", -1, 0.5, 1.0], "error": "SimulationError: Unknown position side: İstanbul"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLO", -1, 1.0, {"$num": "-0"}], "error": "SimulationError: Unknown position side: HELLO"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.c", 0, {"$num": "Infinity"}, 10.0], "error": "SimulationError: Unknown position side: a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["Hello World", 1, 2147483648, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: Hello World"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLOtrailing.", 7, 42.0, 2.0], "error": "SimulationError: Unknown position side: HELLOtrailing."}
+{"fn": "calculate_unrealized_pnl", "args": ["a..b", 2147483647, 10.0, 100.0], "error": "SimulationError: Unknown position side: a..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["  padded  ", -2147483648, 1.0, 3.0], "error": "SimulationError: Unknown position side:   padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["hello", 42, 1, 10], "error": "SimulationError: Unknown position side: hello"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.c", 1, 10.0, 2.0], "error": "SimulationError: Unknown position side: a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["﻿bom﻿bom", 0, {"$num": "-0"}, 9007199254740992.0], "error": "SimulationError: Unknown position side: ﻿bom﻿bom"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.c", 7, 2.0, 0.0], "error": "SimulationError: Unknown position side: a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c日本語のテキスト", 2147483647, 100, 1], "error": "SimulationError: Unknown position side: a😀b😀c日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["Hello World", 7, 42.0, -1.0], "error": "SimulationError: Unknown position side: Hello World"}
+{"fn": "calculate_unrealized_pnl", "args": ["Hello Worldhello world", 0, -1.0, -2.5], "error": "SimulationError: Unknown position side: Hello Worldhello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["emoji 👍🏽 mixΣΊΣΥΦΟΣ", 255, 0.5, 0.5], "error": "SimulationError: Unknown position side: emoji 👍🏽 mixΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["hello world", 1, 10, {"$num": "Infinity"}], "error": "SimulationError: Unknown position side: hello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["hello world", 255, 1.0, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: hello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c", 42, 3.0, 2.0], "error": "SimulationError: Unknown position side: a😀b😀c"}
+{"fn": "calculate_unrealized_pnl", "args": ["{name} has {count} items", -100, -2.5, 2.0], "error": "SimulationError: Unknown position side: {name} has {count} items"}
+{"fn": "calculate_unrealized_pnl", "args": ["é", 0, {"$num": "-Infinity"}, 100], "error": "SimulationError: Unknown position side: é"}
+{"fn": "calculate_unrealized_pnl", "args": ["😀", 100, {"$num": "Infinity"}, -1.0], "error": "SimulationError: Unknown position side: 😀"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLO", 7, 9007199254740992.0, 3.0], "error": "SimulationError: Unknown position side: HELLO"}
+{"fn": "calculate_unrealized_pnl", "args": ["İstanbul", 0, 1000000.0, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: İstanbul"}
+{"fn": "calculate_unrealized_pnl", "args": ["  padded  ", 1, {"$num": "-Infinity"}, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side:   padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["abcİstanbul", 7, 1000.0, 2.0], "error": "SimulationError: Unknown position side: abcİstanbul"}
+{"fn": "calculate_unrealized_pnl", "args": ["line1\nline2", 9223372036854775807, 1000.0, 0.5], "error": "SimulationError: Unknown position side: line1\nline2"}
+{"fn": "calculate_unrealized_pnl", "args": ["", 9223372036854775807, -2.5, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: "}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.tskey_name-1", 9223372036854775807, 42, -1], "error": "SimulationError: Unknown position side: src/a/b.tskey_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.tskey_name-1", 100, 1000000.0, 2147483648.0], "error": "SimulationError: Unknown position side: src/a/b.tskey_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["ΣΊΣΥΦΟΣ", 2147483647, 2147483648.0, 2.0], "error": "SimulationError: Unknown position side: ΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.c", -100, 1000000.0, 42.0], "error": "SimulationError: Unknown position side: a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["éhello world", 9223372036854775807, 3, 2], "error": "SimulationError: Unknown position side: éhello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["ab", -100, 9007199254740992.0, 0.0], "error": "SimulationError: Unknown position side: ab"}
+{"fn": "calculate_unrealized_pnl", "args": ["a..b{name} has {count} items", -1, 0.0, -2.5], "error": "SimulationError: Unknown position side: a..b{name} has {count} items"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 2147483647, 0.5, 0.5], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["ünïcödé./x/**/*.json", 255, 1, 0], "error": "SimulationError: Unknown position side: ünïcödé./x/**/*.json"}
+{"fn": "calculate_unrealized_pnl", "args": ["hello world", 7, 2147483648.0, 100.0], "error": "SimulationError: Unknown position side: hello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["﻿bom", -2147483648, 2.0, 2147483648.0], "error": "SimulationError: Unknown position side: ﻿bom"}
+{"fn": "calculate_unrealized_pnl", "args": ["", 255, 2147483648.0, 1.0], "error": "SimulationError: Unknown position side: "}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキスト", 42, 100, -2.5], "error": "SimulationError: Unknown position side: 日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["a..b", 1, -1.0, {"$num": "-0"}], "error": "SimulationError: Unknown position side: a..b"}
+{"fn": "calculate_unrealized_pnl", "args": [".leadingΣΊΣΥΦΟΣ", 100, {"$num": "-0"}, 0.0], "error": "SimulationError: Unknown position side: .leadingΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["{name} has {count} items", -2147483648, 1000000.0, 3.0], "error": "SimulationError: Unknown position side: {name} has {count} items"}
+{"fn": "calculate_unrealized_pnl", "args": ["ns:key.pathns:key.path", -100, {"$num": "Infinity"}, 3], "error": "SimulationError: Unknown position side: ns:key.pathns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["😀😀", 2147483647, 100.0, 10.0], "error": "SimulationError: Unknown position side: 😀😀"}
+{"fn": "calculate_unrealized_pnl", "args": ["a..b", 100, 42.0, 0.0], "error": "SimulationError: Unknown position side: a..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["hello world", 7, 2.0, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: hello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["a", 2, 1000000, 9007199254740992.0], "error": "SimulationError: Unknown position side: a"}
+{"fn": "calculate_unrealized_pnl", "args": ["abc", 42, 42.0, 100.0], "error": "SimulationError: Unknown position side: abc"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c", 9223372036854775807, 1.0, 0.0], "error": "SimulationError: Unknown position side: a😀b😀c"}
+{"fn": "calculate_unrealized_pnl", "args": ["ΣΊΣΥΦΟΣ", -100, 100.0, 1000000.0], "error": "SimulationError: Unknown position side: ΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["abc", 1, 1, 10], "error": "SimulationError: Unknown position side: abc"}
+{"fn": "calculate_unrealized_pnl", "args": ["é", -2147483648, 1000000.0, 1000.0], "error": "SimulationError: Unknown position side: é"}
+{"fn": "calculate_unrealized_pnl", "args": ["emoji 👍🏽 mix", 0, 42.0, 42.0], "error": "SimulationError: Unknown position side: emoji 👍🏽 mix"}
+{"fn": "calculate_unrealized_pnl", "args": ["a..ba..b", 2147483647, 1000.0, {"$num": "-0"}], "error": "SimulationError: Unknown position side: a..ba..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["{name} has {count} items", 2, {"$num": "-Infinity"}, 9007199254740992.0], "error": "SimulationError: Unknown position side: {name} has {count} items"}
+{"fn": "calculate_unrealized_pnl", "args": ["straße", 2, -1.0, -1.0], "error": "SimulationError: Unknown position side: straße"}
+{"fn": "calculate_unrealized_pnl", "args": ["./x/**/*.json", -100, {"$num": "Infinity"}, -2.5], "error": "SimulationError: Unknown position side: ./x/**/*.json"}
+{"fn": "calculate_unrealized_pnl", "args": ["a:b:c", -1, 9007199254740992.0, 0.5], "error": "SimulationError: Unknown position side: a:b:c"}
+{"fn": "calculate_unrealized_pnl", "args": ["tab\tseparated", -100, 9007199254740992.0, 3], "error": "SimulationError: Unknown position side: tab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.tssrc/a/b.ts", 9223372036854775807, {"$num": "-0"}, -1.0], "error": "SimulationError: Unknown position side: src/a/b.tssrc/a/b.ts"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLO", -1, {"$num": "Infinity"}, 1000.0], "error": "SimulationError: Unknown position side: HELLO"}
+{"fn": "calculate_unrealized_pnl", "args": ["😀", 2, 1.0, 0.0], "error": "SimulationError: Unknown position side: 😀"}
+{"fn": "calculate_unrealized_pnl", "args": ["İstanbulΣΊΣΥΦΟΣ", 9223372036854775807, -2.5, 2], "error": "SimulationError: Unknown position side: İstanbulΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["Hello World", 255, {"$num": "-0"}, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: Hello World"}
+{"fn": "calculate_unrealized_pnl", "args": ["hello worldhello world", 7, 0.0, 3.0], "error": "SimulationError: Unknown position side: hello worldhello world"}
+{"fn": "calculate_unrealized_pnl", "args": [":", -1, -1.0, 0.0], "error": "SimulationError: Unknown position side: :"}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.ts", -100, 0.5, 2], "error": "SimulationError: Unknown position side: src/a/b.ts"}
+{"fn": "calculate_unrealized_pnl", "args": ["ns:key.path", 1, {"$num": "Infinity"}, 10.0], "error": "SimulationError: Unknown position side: ns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c", 9223372036854775807, 2147483648.0, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: a😀b😀c"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.cns:key.path", -100, 100.0, 3.0], "error": "SimulationError: Unknown position side: a.b.cns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["tab\tseparateda..b", 42, 100, 100], "error": "SimulationError: Unknown position side: tab\tseparateda..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["😀", -1, {"$num": "NaN"}, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: 😀"}
+{"fn": "calculate_unrealized_pnl", "args": ["é", -1, 0.0, 10.0], "error": "SimulationError: Unknown position side: é"}
+{"fn": "calculate_unrealized_pnl", "args": ["İstanbul  padded  ", 100, 0.0, 42.0], "error": "SimulationError: Unknown position side: İstanbul  padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["line1\nline2a.b.c", 255, 3, 2], "error": "SimulationError: Unknown position side: line1\nline2a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキスト", 42, 0.5, 1000.0], "error": "SimulationError: Unknown position side: 日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["a", -100, 1000.0, 42.0], "error": "SimulationError: Unknown position side: a"}
+{"fn": "calculate_unrealized_pnl", "args": ["emoji 👍🏽 mix", -100, 100.0, 2147483648.0], "error": "SimulationError: Unknown position side: emoji 👍🏽 mix"}
+{"fn": "calculate_unrealized_pnl", "args": ["Hello World", 42, {"$num": "Infinity"}, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: Hello World"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLOtab\tseparated", -1, 2147483648.0, 42.0], "error": "SimulationError: Unknown position side: HELLOtab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLO", 7, 2.0, 2147483648.0], "error": "SimulationError: Unknown position side: HELLO"}
+{"fn": "calculate_unrealized_pnl", "args": ["ΣΊΣΥΦΟΣ", -2147483648, 0.5, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: ΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["  padded  ", 100, {"$num": "-0"}, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side:   padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["é", -2147483648, -1.0, 1.0], "error": "SimulationError: Unknown position side: é"}
+{"fn": "calculate_unrealized_pnl", "args": ["﻿bomns:key.path", 7, 1.0, 1000.0], "error": "SimulationError: Unknown position side: ﻿bomns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["a..b", 2147483647, 2147483648.0, 0.0], "error": "SimulationError: Unknown position side: a..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["ünïcödé", 2147483647, 2147483648, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: ünïcödé"}
+{"fn": "calculate_unrealized_pnl", "args": ["Hello World", 7, 10.0, -1.0], "error": "SimulationError: Unknown position side: Hello World"}
+{"fn": "calculate_unrealized_pnl", "args": ["tab\tseparated", -1, 1000.0, 2.0], "error": "SimulationError: Unknown position side: tab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["ΣΊΣΥΦΟΣ", 0, -1.0, 1.0], "error": "SimulationError: Unknown position side: ΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["  padded  ", 42, {"$num": "-0"}, 42], "error": "SimulationError: Unknown position side:   padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["tab\tseparated", 100, 2147483648.0, 9007199254740992.0], "error": "SimulationError: Unknown position side: tab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["a:b:c", 0, {"$num": "-0"}, 1000.0], "error": "SimulationError: Unknown position side: a:b:c"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c", -100, {"$num": "-Infinity"}, -2.5], "error": "SimulationError: Unknown position side: a😀b😀c"}
+{"fn": "calculate_unrealized_pnl", "args": ["hello world", 9223372036854775807, 2, 100], "error": "SimulationError: Unknown position side: hello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["﻿bom", -1, 1000000.0, 42.0], "error": "SimulationError: Unknown position side: ﻿bom"}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.ts", 9223372036854775807, {"$num": "Infinity"}, 9007199254740992.0], "error": "SimulationError: Unknown position side: src/a/b.ts"}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキスト", 2, 2.0, 2.0], "error": "SimulationError: Unknown position side: 日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["a..b", 7, 2147483648, 3], "error": "SimulationError: Unknown position side: a..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["﻿bom  padded  ", 255, {"$num": "-Infinity"}, 2147483648.0], "error": "SimulationError: Unknown position side: ﻿bom  padded  "}
+{"fn": "calculate_unrealized_pnl", "args": [":", 9223372036854775807, {"$num": "-Infinity"}, 2147483648.0], "error": "SimulationError: Unknown position side: :"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 9223372036854775807, {"$num": "Infinity"}, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀ctab\tseparated", -1, 2147483648, 42], "error": "SimulationError: Unknown position side: a😀b😀ctab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c日本語のテキスト", 2147483647, {"$num": "-0"}, -2.5], "error": "SimulationError: Unknown position side: a😀b😀c日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["helloline1\nline2", 2, 0.5, 9007199254740992.0], "error": "SimulationError: Unknown position side: helloline1\nline2"}
+{"fn": "calculate_unrealized_pnl", "args": [":", 2147483647, 10.0, -2.5], "error": "SimulationError: Unknown position side: :"}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.ts", 0, 0, 9007199254740992.0], "error": "SimulationError: Unknown position side: src/a/b.ts"}
+{"fn": "calculate_unrealized_pnl", "args": ["ns:key.path", -100, -2.5, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: ns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["straße  padded  ", 2147483647, -2.5, 1000.0], "error": "SimulationError: Unknown position side: straße  padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["hello", 1, {"$num": "Infinity"}, 3.0], "error": "SimulationError: Unknown position side: hello"}
+{"fn": "calculate_unrealized_pnl", "args": ["ünïcödé", 2, 0.5, 1000000], "error": "SimulationError: Unknown position side: ünïcödé"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c", -1, {"$num": "-Infinity"}, -1.0], "error": "SimulationError: Unknown position side: a😀b😀c"}
+{"fn": "calculate_unrealized_pnl", "args": ["./x/**/*.json", 2147483647, {"$num": "Infinity"}, 2147483648.0], "error": "SimulationError: Unknown position side: ./x/**/*.json"}
+{"fn": "calculate_unrealized_pnl", "args": ["ΣΊΣΥΦΟΣ", -100, 3.0, 9007199254740992.0], "error": "SimulationError: Unknown position side: ΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c  padded  ", 255, {"$num": "-0"}, {"$num": "Infinity"}], "error": "SimulationError: Unknown position side: a😀b😀c  padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.ts", 2147483647, 10.0, -2.5], "error": "SimulationError: Unknown position side: src/a/b.ts"}
+{"fn": "calculate_unrealized_pnl", "args": ["é", 7, {"$num": "-0"}, -1.0], "error": "SimulationError: Unknown position side: é"}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.ts", 42, 2.0, 42.0], "error": "SimulationError: Unknown position side: src/a/b.ts"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1日本語のテキスト", 7, {"$num": "NaN"}, -1], "error": "SimulationError: Unknown position side: key_name-1日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["İstanbul", -100, 1000000.0, 2.0], "error": "SimulationError: Unknown position side: İstanbul"}
+{"fn": "calculate_unrealized_pnl", "args": ["emoji 👍🏽 mix", 7, 1.0, 2.0], "error": "SimulationError: Unknown position side: emoji 👍🏽 mix"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLO", -2147483648, 1.0, 0.0], "error": "SimulationError: Unknown position side: HELLO"}
+{"fn": "calculate_unrealized_pnl", "args": ["abc", 100, 2147483648, 9007199254740992.0], "error": "SimulationError: Unknown position side: abc"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀cΣΊΣΥΦΟΣ", 7, 100.0, 3.0], "error": "SimulationError: Unknown position side: a😀b😀cΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 2147483647, -2.5, 42.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["tab\tseparated", 7, 42.0, -1.0], "error": "SimulationError: Unknown position side: tab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["ns:key.path", 42, 9007199254740992.0, 9007199254740992.0], "error": "SimulationError: Unknown position side: ns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["hello world", 9223372036854775807, -2.5, 1.0], "error": "SimulationError: Unknown position side: hello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLO", 42, -2.5, 1000000.0], "error": "SimulationError: Unknown position side: HELLO"}
+{"fn": "calculate_unrealized_pnl", "args": ["trailing.", -2147483648, 1000.0, 10.0], "error": "SimulationError: Unknown position side: trailing."}
+{"fn": "calculate_unrealized_pnl", "args": ["a", 2147483647, {"$num": "NaN"}, 9007199254740992.0], "error": "SimulationError: Unknown position side: a"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.c", 1, 100.0, {"$num": "-0"}], "error": "SimulationError: Unknown position side: a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 2, {"$num": "-0"}, 3.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["﻿bom", 42, 10.0, 100.0], "error": "SimulationError: Unknown position side: ﻿bom"}
+{"fn": "calculate_unrealized_pnl", "args": ["straße", -2147483648, 9007199254740992.0, 1000000], "error": "SimulationError: Unknown position side: straße"}
+{"fn": "calculate_unrealized_pnl", "args": ["abhello", 2147483647, 3.0, {"$num": "-Infinity"}], "error": "SimulationError: Unknown position side: abhello"}
+{"fn": "calculate_unrealized_pnl", "args": ["tab\tseparated", 100, {"$num": "NaN"}, -1.0], "error": "SimulationError: Unknown position side: tab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["HELLO", 255, 0.0, 9007199254740992.0], "error": "SimulationError: Unknown position side: HELLO"}
+{"fn": "calculate_unrealized_pnl", "args": ["emoji 👍🏽 mix", -100, -2.5, {"$num": "-0"}], "error": "SimulationError: Unknown position side: emoji 👍🏽 mix"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.c", 2147483647, 2.0, 0.0], "error": "SimulationError: Unknown position side: a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["line1\nline2", 2147483647, 42.0, 100.0], "error": "SimulationError: Unknown position side: line1\nline2"}
+{"fn": "calculate_unrealized_pnl", "args": ["abc", 100, -2.5, 1000000.0], "error": "SimulationError: Unknown position side: abc"}
+{"fn": "calculate_unrealized_pnl", "args": ["ünïcödé", -1, {"$num": "-Infinity"}, {"$num": "Infinity"}], "error": "SimulationError: Unknown position side: ünïcödé"}
+{"fn": "calculate_unrealized_pnl", "args": ["a:b:c", -100, -2.5, 3.0], "error": "SimulationError: Unknown position side: a:b:c"}
+{"fn": "calculate_unrealized_pnl", "args": ["{name} has {count} items", 42, 0.5, 1000.0], "error": "SimulationError: Unknown position side: {name} has {count} items"}
+{"fn": "calculate_unrealized_pnl", "args": ["hello world", -100, -2.5, 10.0], "error": "SimulationError: Unknown position side: hello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c", -1, 1000, 1000000], "error": "SimulationError: Unknown position side: a😀b😀c"}
+{"fn": "calculate_unrealized_pnl", "args": ["a..b", 0, {"$num": "-0"}, 1000.0], "error": "SimulationError: Unknown position side: a..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["straße", 255, 1000000.0, {"$num": "-0"}], "error": "SimulationError: Unknown position side: straße"}
+{"fn": "calculate_unrealized_pnl", "args": [":日本語のテキスト", -1, 2.0, {"$num": "-0"}], "error": "SimulationError: Unknown position side: :日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": [".leading", 100, 2147483648, {"$num": "Infinity"}], "error": "SimulationError: Unknown position side: .leading"}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキストns:key.path", -1, 1000.0, 1000.0], "error": "SimulationError: Unknown position side: 日本語のテキストns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["﻿bom", 2147483647, 3.0, 2.0], "error": "SimulationError: Unknown position side: ﻿bom"}
+{"fn": "calculate_unrealized_pnl", "args": ["ab", -100, 0.0, {"$num": "-0"}], "error": "SimulationError: Unknown position side: ab"}
+{"fn": "calculate_unrealized_pnl", "args": ["trailing.", 7, {"$num": "Infinity"}, 2147483648], "error": "SimulationError: Unknown position side: trailing."}
+{"fn": "calculate_unrealized_pnl", "args": ["astraße", -1, {"$num": "NaN"}, 2147483648.0], "error": "SimulationError: Unknown position side: astraße"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.c", 100, 1.0, 3.0], "error": "SimulationError: Unknown position side: a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["emoji 👍🏽 mixemoji 👍🏽 mix", 0, 2147483648.0, 42.0], "error": "SimulationError: Unknown position side: emoji 👍🏽 mixemoji 👍🏽 mix"}
+{"fn": "calculate_unrealized_pnl", "args": ["helloline1\nline2", 9223372036854775807, {"$num": "NaN"}, -2.5], "error": "SimulationError: Unknown position side: helloline1\nline2"}
+{"fn": "calculate_unrealized_pnl", "args": [".leadingHELLO", 100, {"$num": "-Infinity"}, 42.0], "error": "SimulationError: Unknown position side: .leadingHELLO"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 42, 2147483648.0, 1000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["tab\tseparated", 1, 0.5, 9007199254740992.0], "error": "SimulationError: Unknown position side: tab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": ["", 255, {"$num": "-0"}, {"$num": "Infinity"}], "error": "SimulationError: Unknown position side: "}
+{"fn": "calculate_unrealized_pnl", "args": ["emoji 👍🏽 mix", 0, {"$num": "-Infinity"}, 10.0], "error": "SimulationError: Unknown position side: emoji 👍🏽 mix"}
+{"fn": "calculate_unrealized_pnl", "args": ["straße", 9223372036854775807, 100.0, 1.0], "error": "SimulationError: Unknown position side: straße"}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキスト", 42, 1.0, 9007199254740992.0], "error": "SimulationError: Unknown position side: 日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["a.b.c", -1, -2.5, -2.5], "error": "SimulationError: Unknown position side: a.b.c"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b😀c", 7, 9007199254740992.0, {"$num": "Infinity"}], "error": "SimulationError: Unknown position side: a😀b😀c"}
+{"fn": "calculate_unrealized_pnl", "args": ["ns:key.path", 1, 0.0, 3.0], "error": "SimulationError: Unknown position side: ns:key.path"}
+{"fn": "calculate_unrealized_pnl", "args": ["  padded  ", 2147483647, 0.5, 3.0], "error": "SimulationError: Unknown position side:   padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["src/a/b.tsab", 2, 0, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: src/a/b.tsab"}
+{"fn": "calculate_unrealized_pnl", "args": ["", 100, 1000000.0, 3.0], "error": "SimulationError: Unknown position side: "}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキスト", 7, 2.0, 42.0], "error": "SimulationError: Unknown position side: 日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["", 42, 100.0, 100.0], "error": "SimulationError: Unknown position side: "}
+{"fn": "calculate_unrealized_pnl", "args": ["", 42, 100, {"$num": "NaN"}], "error": "SimulationError: Unknown position side: "}
+{"fn": "calculate_unrealized_pnl", "args": ["abcab", -2147483648, 0.0, 0.0], "error": "SimulationError: Unknown position side: abcab"}
+{"fn": "calculate_unrealized_pnl", "args": ["a", 0, 9007199254740992.0, -1.0], "error": "SimulationError: Unknown position side: a"}
+{"fn": "calculate_unrealized_pnl", "args": [":", 9223372036854775807, 1.0, 3.0], "error": "SimulationError: Unknown position side: :"}
+{"fn": "calculate_unrealized_pnl", "args": ["ünïcödé", 2, -2.5, -2.5], "error": "SimulationError: Unknown position side: ünïcödé"}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキスト", 9223372036854775807, 10.0, {"$num": "-0"}], "error": "SimulationError: Unknown position side: 日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1ünïcödé", -2147483648, -2.5, 2.0], "error": "SimulationError: Unknown position side: key_name-1ünïcödé"}
+{"fn": "calculate_unrealized_pnl", "args": ["İstanbultab\tseparated", 2147483647, 0.0, 10.0], "error": "SimulationError: Unknown position side: İstanbultab\tseparated"}
+{"fn": "calculate_unrealized_pnl", "args": [":a..b", -1, {"$num": "-Infinity"}, -2.5], "error": "SimulationError: Unknown position side: :a..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["a..b", -1, {"$num": "NaN"}, {"$num": "-0"}], "error": "SimulationError: Unknown position side: a..b"}
+{"fn": "calculate_unrealized_pnl", "args": ["line1\nline2hello world", 255, 0.5, 3.0], "error": "SimulationError: Unknown position side: line1\nline2hello world"}
+{"fn": "calculate_unrealized_pnl", "args": ["  padded  ", -100, 2147483648.0, {"$num": "NaN"}], "error": "SimulationError: Unknown position side:   padded  "}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語のテキスト", 2147483647, -1, 0.5], "error": "SimulationError: Unknown position side: 日本語のテキスト"}
+{"fn": "calculate_unrealized_pnl", "args": ["héllo wörld", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: héllo wörld"}
+{"fn": "calculate_unrealized_pnl", "args": ["👍🏽 thumbs", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: 👍🏽 thumbs"}
+{"fn": "calculate_unrealized_pnl", "args": ["日本語", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: 日本語"}
+{"fn": "calculate_unrealized_pnl", "args": ["", 100, {"$num": "-Infinity"}, 1000000], "error": "SimulationError: Unknown position side: "}
+{"fn": "calculate_unrealized_pnl", "args": ["é", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: é"}
+{"fn": "calculate_unrealized_pnl", "args": ["İstanbul", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: İstanbul"}
+{"fn": "calculate_unrealized_pnl", "args": ["straße", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: straße"}
+{"fn": "calculate_unrealized_pnl", "args": ["ılık ırmak", 100, {"$num": "-Infinity"}, 1000000], "error": "SimulationError: Unknown position side: ılık ırmak"}
+{"fn": "calculate_unrealized_pnl", "args": ["👨‍👩‍👧 family", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: 👨‍👩‍👧 family"}
+{"fn": "calculate_unrealized_pnl", "args": ["a b", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: a b"}
+{"fn": "calculate_unrealized_pnl", "args": ["ΣΊΣΥΦΟΣ", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: ΣΊΣΥΦΟΣ"}
+{"fn": "calculate_unrealized_pnl", "args": ["a😀b", 100, {"$num": "-Infinity"}, 1000000], "error": "SimulationError: Unknown position side: a😀b"}
+{"fn": "calculate_unrealized_pnl", "args": ["﻿bom", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: ﻿bom"}
+{"fn": "calculate_unrealized_pnl", "args": ["a²b x½ y①", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: a²b x½ y①"}
+{"fn": "calculate_unrealized_pnl", "args": ["aⅠb Ⅻ", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: aⅠb Ⅻ"}
+{"fn": "calculate_unrealized_pnl", "args": ["a𐐀b 𝐀bc", 100, {"$num": "-Infinity"}, 1000000], "error": "SimulationError: Unknown position side: a𐐀b 𝐀bc"}
+{"fn": "calculate_unrealized_pnl", "args": ["कि ٣٤", 100, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: कि ٣٤"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", -7, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", -1, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 0, {"$num": "-Infinity"}, 1000000], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 2147483648, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", -2147483649, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 9007199254740993, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 9223372036854775807, {"$num": "-Infinity"}, 1000000], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", -9223372036854775808, {"$num": "-Infinity"}, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, -7.5, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, 0.1, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, 0.30000000000000004, 1000000], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, 1e+21, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, 1e-07, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, 5e-324, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, 1.7976931348623157e+308, 1000000], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, 9007199254740992.0, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-0"}, 1000000.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, -7.5], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, 0.1], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, 0.30000000000000004], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, 1e+21], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, 1e-07], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, 5e-324], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, 1.7976931348623157e+308], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, 9007199254740992.0], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "calculate_unrealized_pnl", "args": ["key_name-1", 100, {"$num": "-Infinity"}, {"$num": "-0"}], "error": "SimulationError: Unknown position side: key_name-1"}
+{"fn": "check_margin_status", "args": [2147483648.0, 42.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [100.0, 1000000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, 3.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "NaN"}, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.5, 100.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, 1000000.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-1.0, 100.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [3, 1000], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, 10.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2.0, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000.0, 100.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, 9007199254740992.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [42.0, 2.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2.0, 2.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [42, 1000000], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.0, 2.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1.0, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1.0, 10.0], "ok": "CALL_MARGIN"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, 3.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-1.0, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [100.0, 3.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-2.5, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, 100.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1.0, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "NaN"}, 3], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [42.0, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [3.0, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000.0, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, 1000], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1.0, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.0, 10.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.5, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2147483648.0, 1000000.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2.0, 1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, 2], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-1.0, 3.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2147483648.0, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2147483648.0, 3.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [3.0, 10.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1.0, 1000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "NaN"}, 9007199254740992.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [10, 3], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, -1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1.0, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [3.0, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2.0, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1.0, 3.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000000, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "NaN"}, 42.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000000.0, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.5, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0, 1], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [3.0, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000000.0, 0.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-2.5, 2147483648], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.5, 1000000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-1.0, -1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [100.0, -1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2147483648.0, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1.0, 100.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-2.5, 1000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000, 10], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2.0, 3.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [100.0, 100.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2.0, -1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [10, 1000000], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [10.0, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-2.5, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-2.5, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000, 42], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "NaN"}, 10.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 1000000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-1, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [42.0, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [100.0, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [10.0, -1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 100], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1.0, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 10.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, 1000.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648, 0.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000000.0, 10.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000000.0, 1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2.0, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2, 1000000], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000.0, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000.0, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-2.5, 10.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.5, 1000], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.5, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.5, 3.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "NaN"}, 0.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 0.5], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [10.0, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [100.0, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000, -1], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.0, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [100.0, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.5, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2, 0.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, 2.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.5, 2.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.0, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, 100], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-1.0, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [3.0, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-2.5, 3], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [100.0, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [10.0, 2.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000000, 3], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [42.0, 42.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [42.0, 1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, 0.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0, 1000000], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2.0, 100.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.5, 10.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [100, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 1000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2.0, 1000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [42.0, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, 42], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, 1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000.0, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [100.0, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000000, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000000.0, -1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, 2147483648.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000.0, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1.0, 1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000000.0, 1000000.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-2.5, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-2.5, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000000.0, 1000.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, 100.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1000.0, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "NaN"}, {"$num": "-Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, 0.5], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, 42.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-1.0, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-1, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [42.0, {"$num": "Infinity"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, 2.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000, 2], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000.0, 0.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-2.5, 1000000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [100.0, 1000.0], "ok": "CALL_MARGIN"}
+{"fn": "check_margin_status", "args": [3, 42], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.0, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.5, 0.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "NaN"}, 2147483648.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [10.0, 2147483648.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-1, 1000000], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-2.5, 100.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [100.0, 1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, 1000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0, -2.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1.0, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [3.0, -1.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-0"}, 0.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-1, 10], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$num": "Infinity"}, 1000000.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-2.5, {"$num": "-0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000000.0, 100.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000, 1], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, 2147483648.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-1.0, 1000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [100.0, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1, 2], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [10.0, 0.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$num": "-Infinity"}, {"$num": "Infinity"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [0.0, 3.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [-1, 2147483648], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.0, 0.5], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.0, {"$num": "NaN"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1000.0, 1000000.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2147483648, 10], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [-7.5, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.1, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [0.30000000000000004, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1e+21, 42], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [1e-07, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [5e-324, 42.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [1.7976931348623157e+308, 42.0], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [9007199254740992.0, 42], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, -7.5], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, 0.1], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, 0.30000000000000004], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648, 1e+21], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2147483648.0, 1e-07], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, 5e-324], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [2147483648.0, 1.7976931348623157e+308], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [2147483648, 9007199254740992.0], "ok": "FORCE_LIQUIDATION"}
+{"fn": "compute_margin_ratio", "args": [3.0, 9007199254740992.0], "ok": 3.3306690738754696e-16}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [10.0, 1000.0], "ok": 0.01}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, 10], "ok": {"$num": "-Infinity"}}
+{"fn": "compute_margin_ratio", "args": [1.0, 1000000.0], "ok": 1e-06}
+{"fn": "compute_margin_ratio", "args": [42.0, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [42.0, 0.5], "ok": {"$float": "84.0"}}
+{"fn": "compute_margin_ratio", "args": [0.5, 1], "ok": 0.5}
+{"fn": "compute_margin_ratio", "args": [0.5, 100.0], "ok": 0.005}
+{"fn": "compute_margin_ratio", "args": [10.0, 9007199254740992.0], "ok": 1.1102230246251565e-15}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [2, 0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [3.0, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1000000.0, -1.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 1000.0], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [-2.5, 2147483648], "ok": -1.1641532182693481e-09}
+{"fn": "compute_margin_ratio", "args": [3.0, 1.0], "ok": {"$float": "3.0"}}
+{"fn": "compute_margin_ratio", "args": [-1.0, 1000.0], "ok": -0.001}
+{"fn": "compute_margin_ratio", "args": [2147483648.0, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, 3], "ok": {"$num": "-Infinity"}}
+{"fn": "compute_margin_ratio", "args": [0.5, 10.0], "ok": 0.05}
+{"fn": "compute_margin_ratio", "args": [1000000.0, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1000000.0, 10.0], "ok": {"$float": "100000.0"}}
+{"fn": "compute_margin_ratio", "args": [1000000, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, 3.0], "ok": 3002399751580330.5}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, -1.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [3.0, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1000, 1], "ok": {"$float": "1000.0"}}
+{"fn": "compute_margin_ratio", "args": [2147483648.0, 10.0], "ok": 214748364.8}
+{"fn": "compute_margin_ratio", "args": [3.0, 0.5], "ok": {"$float": "6.0"}}
+{"fn": "compute_margin_ratio", "args": [2147483648.0, -1.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1000, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [1000000.0, 0.5], "ok": {"$float": "2000000.0"}}
+{"fn": "compute_margin_ratio", "args": [42.0, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [1000000.0, 2147483648.0], "ok": 0.00046566128730773926}
+{"fn": "compute_margin_ratio", "args": [100, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, {"$num": "Infinity"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [-1.0, {"$num": "Infinity"}], "ok": {"$num": "-0"}}
+{"fn": "compute_margin_ratio", "args": [10.0, -1.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1000, 1000000], "ok": 0.001}
+{"fn": "compute_margin_ratio", "args": [0.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [100.0, 42.0], "ok": 2.380952380952381}
+{"fn": "compute_margin_ratio", "args": [3.0, 1000000.0], "ok": 3e-06}
+{"fn": "compute_margin_ratio", "args": [2, 1], "ok": {"$float": "2.0"}}
+{"fn": "compute_margin_ratio", "args": [10.0, 3.0], "ok": 3.3333333333333335}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, 1000000.0], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, {"$num": "-0"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 3], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [1000.0, 2147483648.0], "ok": 4.6566128730773926e-07}
+{"fn": "compute_margin_ratio", "args": [-1.0, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, -1], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1000000.0, 2.0], "ok": {"$float": "500000.0"}}
+{"fn": "compute_margin_ratio", "args": [-1.0, 42.0], "ok": -0.023809523809523808}
+{"fn": "compute_margin_ratio", "args": [2147483648, 100], "ok": 21474836.48}
+{"fn": "compute_margin_ratio", "args": [42.0, 100.0], "ok": 0.42}
+{"fn": "compute_margin_ratio", "args": [2147483648.0, 2.0], "ok": {"$float": "1073741824.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, 10.0], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [3, 3], "ok": {"$float": "1.0"}}
+{"fn": "compute_margin_ratio", "args": [2.0, 100.0], "ok": 0.02}
+{"fn": "compute_margin_ratio", "args": [10.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [1.0, 0.5], "ok": {"$float": "2.0"}}
+{"fn": "compute_margin_ratio", "args": [100, 1000000], "ok": 0.0001}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, 3.0], "ok": {"$num": "-0"}}
+{"fn": "compute_margin_ratio", "args": [-2.5, 1.0], "ok": -2.5}
+{"fn": "compute_margin_ratio", "args": [1000.0, -1.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, {"$num": "-0"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0.5, 1000.0], "ok": 0.0005}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, 0.5], "ok": {"$float": "1.8014398509481984e+16"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 2147483648], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [2.0, 3.0], "ok": 0.6666666666666666}
+{"fn": "compute_margin_ratio", "args": [0.5, 0.5], "ok": {"$float": "1.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [10.0, 10.0], "ok": {"$float": "1.0"}}
+{"fn": "compute_margin_ratio", "args": [0.0, 2147483648.0], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [42, 2], "ok": {"$float": "21.0"}}
+{"fn": "compute_margin_ratio", "args": [3.0, 1000.0], "ok": 0.003}
+{"fn": "compute_margin_ratio", "args": [42.0, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1000000.0, 3.0], "ok": 333333.3333333333}
+{"fn": "compute_margin_ratio", "args": [1, -1], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0.5, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 9007199254740992.0], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [-2.5, 1000000.0], "ok": -2.5e-06}
+{"fn": "compute_margin_ratio", "args": [1000, 9007199254740992.0], "ok": 1.1102230246251565e-13}
+{"fn": "compute_margin_ratio", "args": [100.0, 100.0], "ok": {"$float": "1.0"}}
+{"fn": "compute_margin_ratio", "args": [100.0, 9007199254740992.0], "ok": 1.1102230246251565e-14}
+{"fn": "compute_margin_ratio", "args": [-2.5, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, 1000000], "ok": {"$num": "-0"}}
+{"fn": "compute_margin_ratio", "args": [3.0, 42.0], "ok": 0.07142857142857142}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, 100.0], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, 9007199254740992.0], "ok": {"$float": "1.0"}}
+{"fn": "compute_margin_ratio", "args": [1, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [-2.5, -1.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [10.0, 1.0], "ok": {"$float": "10.0"}}
+{"fn": "compute_margin_ratio", "args": [100.0, 10.0], "ok": {"$float": "10.0"}}
+{"fn": "compute_margin_ratio", "args": [10, 0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [2.0, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 0.5], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, 2147483648.0], "ok": {"$num": "-Infinity"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [-2.5, 3.0], "ok": -0.8333333333333334}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [1000.0, 2.0], "ok": {"$float": "500.0"}}
+{"fn": "compute_margin_ratio", "args": [1, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [-2.5, 9007199254740992.0], "ok": -2.7755575615628914e-16}
+{"fn": "compute_margin_ratio", "args": [10.0, 2147483648.0], "ok": 4.6566128730773926e-09}
+{"fn": "compute_margin_ratio", "args": [100.0, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [2147483648, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1.0, 10.0], "ok": 0.1}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, {"$num": "-0"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [2.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [42, 10], "ok": 4.2}
+{"fn": "compute_margin_ratio", "args": [2.0, 2.0], "ok": {"$float": "1.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 2.0], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [1.0, 9007199254740992.0], "ok": 1.1102230246251565e-16}
+{"fn": "compute_margin_ratio", "args": [-2.5, 10], "ok": -0.25}
+{"fn": "compute_margin_ratio", "args": [-2.5, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [2147483648.0, 2147483648.0], "ok": {"$float": "1.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, {"$num": "-0"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, {"$num": "Infinity"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [1000000.0, 1000000.0], "ok": {"$float": "1.0"}}
+{"fn": "compute_margin_ratio", "args": [42.0, 2147483648.0], "ok": 1.955777406692505e-08}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [3, 10], "ok": 0.3}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, 2.0], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [1000000, 1000], "ok": {"$float": "1000.0"}}
+{"fn": "compute_margin_ratio", "args": [0.0, 1000.0], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, 100.0], "ok": {"$num": "-Infinity"}}
+{"fn": "compute_margin_ratio", "args": [100.0, 1000.0], "ok": 0.1}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 10], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [1000.0, 0.5], "ok": {"$float": "2000.0"}}
+{"fn": "compute_margin_ratio", "args": [1000000.0, {"$num": "-0"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0.0, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [-2.5, 2.0], "ok": -1.25}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 42.0], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [0.0, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, {"$num": "Infinity"}], "ok": {"$num": "-0"}}
+{"fn": "compute_margin_ratio", "args": [1000.0, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1.0, 100.0], "ok": 0.01}
+{"fn": "compute_margin_ratio", "args": [10.0, 2.0], "ok": {"$float": "5.0"}}
+{"fn": "compute_margin_ratio", "args": [42, 1000], "ok": 0.042}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, -1.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, -1.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [100.0, 2.0], "ok": {"$float": "50.0"}}
+{"fn": "compute_margin_ratio", "args": [0.5, -1], "ok": null}
+{"fn": "compute_margin_ratio", "args": [1000.0, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [2.0, 2147483648.0], "ok": 9.313225746154785e-10}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, 1000000], "ok": 9007199254.740992}
+{"fn": "compute_margin_ratio", "args": [10.0, 1000000.0], "ok": 1e-05}
+{"fn": "compute_margin_ratio", "args": [0.0, 1.0], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, 1000.0], "ok": {"$num": "-Infinity"}}
+{"fn": "compute_margin_ratio", "args": [0.5, 1000000], "ok": 5e-07}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [100.0, 0.5], "ok": {"$float": "200.0"}}
+{"fn": "compute_margin_ratio", "args": [2147483648.0, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0.5, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, 9007199254740992.0], "ok": {"$num": "-0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, {"$num": "-0"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [-1, 0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0.0, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [100.0, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [42.0, 1.0], "ok": {"$float": "42.0"}}
+{"fn": "compute_margin_ratio", "args": [2, 10], "ok": 0.2}
+{"fn": "compute_margin_ratio", "args": [10.0, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [2147483648.0, {"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [3.0, 2147483648.0], "ok": 1.3969838619232178e-09}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, 42], "ok": {"$num": "-Infinity"}}
+{"fn": "compute_margin_ratio", "args": [-1.0, 100.0], "ok": -0.01}
+{"fn": "compute_margin_ratio", "args": [10.0, 0.5], "ok": {"$float": "20.0"}}
+{"fn": "compute_margin_ratio", "args": [-1.0, 1.0], "ok": {"$float": "-1.0"}}
+{"fn": "compute_margin_ratio", "args": [1000000, 0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [2.0, 42.0], "ok": 0.047619047619047616}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, 42.0], "ok": {"$num": "-0"}}
+{"fn": "compute_margin_ratio", "args": [1000.0, 10.0], "ok": {"$float": "100.0"}}
+{"fn": "compute_margin_ratio", "args": [9007199254740992.0, 10], "ok": 900719925474099.2}
+{"fn": "compute_margin_ratio", "args": [10.0, 42.0], "ok": 0.23809523809523808}
+{"fn": "compute_margin_ratio", "args": [{"$num": "Infinity"}, 100.0], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0.5, {"$num": "-0"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0.5, 9007199254740992.0], "ok": 5.551115123125783e-17}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-0"}, 0.5], "ok": {"$num": "-0"}}
+{"fn": "compute_margin_ratio", "args": [{"$num": "NaN"}, 3.0], "ok": {"$num": "NaN"}}
+{"fn": "compute_margin_ratio", "args": [2, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0.5, 42.0], "ok": 0.011904761904761904}
+{"fn": "compute_margin_ratio", "args": [-1.0, 9007199254740992.0], "ok": -1.1102230246251565e-16}
+{"fn": "compute_margin_ratio", "args": [0.0, {"$num": "-Infinity"}], "ok": null}
+{"fn": "compute_margin_ratio", "args": [0, 42], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [1.0, -2.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [42.0, 9007199254740992.0], "ok": 4.6629367034256575e-15}
+{"fn": "compute_margin_ratio", "args": [{"$num": "-Infinity"}, 0.0], "ok": null}
+{"fn": "compute_margin_ratio", "args": [2, 9007199254740992.0], "ok": 2.220446049250313e-16}
+{"fn": "compute_margin_ratio", "args": [-7.5, 9007199254740992.0], "ok": -8.326672684688674e-16}
+{"fn": "compute_margin_ratio", "args": [0.1, 9007199254740992.0], "ok": 1.1102230246251566e-17}
+{"fn": "compute_margin_ratio", "args": [0.30000000000000004, 9007199254740992.0], "ok": 3.33066907387547e-17}
+{"fn": "compute_margin_ratio", "args": [1e+21, 9007199254740992.0], "ok": 111022.30246251565}
+{"fn": "compute_margin_ratio", "args": [1e-07, 9007199254740992.0], "ok": 1.1102230246251565e-23}
+{"fn": "compute_margin_ratio", "args": [5e-324, 9007199254740992.0], "ok": {"$float": "0.0"}}
+{"fn": "compute_margin_ratio", "args": [1.7976931348623157e+308, 9007199254740992.0], "ok": {"$float": "1.9958403095347196e+292"}}
+{"fn": "compute_margin_ratio", "args": [3, -7.5], "ok": null}
+{"fn": "compute_margin_ratio", "args": [3.0, 0.1], "ok": {"$float": "30.0"}}
+{"fn": "compute_margin_ratio", "args": [3.0, 0.30000000000000004], "ok": 9.999999999999998}
+{"fn": "compute_margin_ratio", "args": [3.0, 1e+21], "ok": 3e-21}
+{"fn": "compute_margin_ratio", "args": [3, 1e-07], "ok": {"$float": "30000000.0"}}
+{"fn": "compute_margin_ratio", "args": [3.0, 5e-324], "ok": {"$num": "Infinity"}}
+{"fn": "compute_margin_ratio", "args": [3.0, 1.7976931348623157e+308], "ok": 1.668805393880401e-308}
+{"fn": "compute_margin_ratio", "args": [3.0, {"$num": "-0"}], "ok": null}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], 1000000.0], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, "x", {"a": {"b": "c"}}], {"$num": "Infinity"}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [true, {"$num": "-0"}], "error": "TypeError: 'bool' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [[], {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [["x", "x", ["a", 1]], 2147483648.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x"]], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{"a": "b"}, 0.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1]], 9007199254740992.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, ["a", 1]], 2.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{"a": "b"}, 2.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], {}, {"a": {"b": "c"}}], 100.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x"], 1000000], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, null], {"$undefined": true}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[null, "x"]], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, {}, {"a": "b"}], {"$undefined": true}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1]], {"$undefined": true}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], -1.0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [{"a": {"b": "c"}}, 2.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], {"a": "b"}], {"$undefined": true}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}, []], 1000.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}, ["a", 1]]], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], "x", true], 1000.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], ["a", 1]], {"$num": "Infinity"}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{"a": "b"}, 42.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x"], 9007199254740992.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x", ["a", 1], {"a": "b"}], 0.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [null, {"$num": "-Infinity"}], "error": "TypeError: 'NoneType' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, 0], -2.5], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, {"a": {"b": "c"}}], 1000.0], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x", ["a", 1]], 1.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], 0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[], 9007199254740992.0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[]], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, {}, null], -1.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, {"a": {"b": "c"}}]], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, true, null], {"$num": "NaN"}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0, ["a", 1]], 0.0], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [true, 42.0], "error": "TypeError: 'bool' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [{}, {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[0, {"a": {"b": "c"}}], 10.0], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, ["a", 1], {"a": "b"}], -2.5], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], {"$num": "NaN"}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[{}, {"a": {"b": "c"}}, "x"], {"$undefined": true}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true], 42.0], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{}, {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [["x"], -2.5], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["a", 1], -1], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, {"a": {"b": "c"}}, true]], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, null]], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}], 42.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[], true], 1], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, {}], {"$undefined": true}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], -2.5], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}, {"a": "b"}], 1000000.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [0, {"$undefined": true}], "error": "TypeError: 'int' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [{"a": "b"}], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, {"a": "b"}, 0], 0.5], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, ["a", 1]], 0.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, []], {"$num": "Infinity"}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[], []], {"$num": "NaN"}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null], {"$undefined": true}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1]], 1000.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true], 2147483648], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}], 100.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, null, {}], 2.0], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0, null], 42.0], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}]], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}], -2.5], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], {}], 3.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true], 1000.0], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], 42], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[{}, ["a", 1], null]], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, {"a": "b"}]], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], 1000000.0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[0, null, "x"]], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0, 0, []], 1000.0], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}], 1000000.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[]], -2.5], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, 0, {"a": "b"}], 0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0], 9007199254740992.0], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[]], 1.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, []], {"$num": "-Infinity"}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}], {"$undefined": true}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, "x", {}], 9007199254740992.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, {}], 9007199254740992.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true], -1.0], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, []]], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["a", 1], 2147483648.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], 1000.0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[true, {"a": "b"}, true], {"$num": "-0"}], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], {"$num": "-0"}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[null, 0], {"$num": "-Infinity"}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], [], ["a", 1]], -1.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["a", 1], {"$num": "-0"}], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, true, null], 2], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], "x", []], {"$num": "Infinity"}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], ["a", 1]], {"$undefined": true}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true], {"$num": "-Infinity"}], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], 2], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}, {"a": "b"}], 42.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[]], 10.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{"a": "b"}, 1.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": ["x", 0.5], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0]], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[], 0], 0.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, {"a": {"b": "c"}}, ["a", 1]], 1000.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, {"a": {"b": "c"}}, null], 10], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x"], {"$undefined": true}], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[]], 2147483648.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, {"a": {"b": "c"}}], 2.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], 0], 2147483648], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], true, "x"], -1.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, "x", 0], {"$undefined": true}], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, "x", {"a": "b"}], 2.0], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[], null, {"a": "b"}], 1000000], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}], 2147483648.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[], null, 0], 1.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0], {"$num": "Infinity"}], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, null], 1000000], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x", {}, "x"], 3.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[], {"a": {"b": "c"}}], {"$num": "-Infinity"}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, 0, []], 9007199254740992.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0, true, "x"], {"$num": "Infinity"}], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1]], 2.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0], {"$undefined": true}], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [true, {"$num": "NaN"}], "error": "TypeError: 'bool' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [["a", 1], {"$num": "NaN"}], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x", [], {"a": {"b": "c"}}], 2147483648.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}], 0.5], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], 2147483648.0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[{}], 3], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0, ["a", 1]], 3.0], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], {"$num": "-Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[0, [], {"a": {"b": "c"}}], {"$undefined": true}], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}], 0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [0, {"$num": "-Infinity"}], "error": "TypeError: 'int' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [{"a": "b"}, -1.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, {"a": {"b": "c"}}], {"$num": "-Infinity"}], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [true, {"$num": "-Infinity"}], "error": "TypeError: 'bool' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [{}, 3.0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [["x", 0], 100.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0, {"a": {"b": "c"}}], -2.5], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["a", 1], 10], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], 0], 0.5], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}], {"$num": "Infinity"}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}], {"$undefined": true}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}, ["a", 1]], 3], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x"], -1.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [null, 100.0], "error": "TypeError: 'NoneType' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [{}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[true, null], 100], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, 0, {"a": "b"}], {"$undefined": true}], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, {"a": {"b": "c"}}, null], 1000000.0], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{"a": "b"}, 0.5], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0, 0], {"$undefined": true}], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], "x"], -1.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[], {"a": "b"}], 0.5], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[]], {"$undefined": true}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0], 1000000], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}], -1.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[[], 0, []], 1000.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], {"a": "b"}, null], {"$num": "-0"}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[0, "x", {"a": "b"}], 100], "error": "AttributeError: 'int' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, "x"], {"$undefined": true}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x", {}], 1000000.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{"a": {"b": "c"}}, {"$undefined": true}], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1]], {"$num": "Infinity"}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, true], -2.5], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1]]], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], 1.0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[null], 1000], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{"a": "b"}, 1000000.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}, 0], 10.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, true], {"$undefined": true}], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true]], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], 0, {}]], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [0], "error": "TypeError: 'int' object is not iterable"}
+{"fn": "total_derivative_position_value", "args": [["x"], 0.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, {"a": "b"}], 1000000], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, "x", true], {"$num": "Infinity"}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{"a": {"b": "c"}}, 0.5], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{}, {"a": {"b": "c"}}], 3.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x"], 10], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], {}], {"$undefined": true}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[], 100.0], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[[]], 0.0], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1], true, true], 2], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, {}, {}]], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [["x", 0], 2.0], "error": "AttributeError: 'str' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, {"a": "b"}, []], 1000.0], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}, "x"], {"$num": "NaN"}], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[true, []], {"$num": "-Infinity"}], "error": "AttributeError: 'bool' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[["a", 1]], {"$num": "-Infinity"}], "error": "AttributeError: 'list' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}, [], null], 1.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": "b"}], 10], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [{}, {"$num": "Infinity"}], "ok": {"$float": "0.0"}}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}], 100.0], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, "x"], {"$num": "-Infinity"}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[{"a": {"b": "c"}}, {"a": {"b": "c"}}, {"a": {"b": "c"}}], -1], "error": "AttributeError: 'dict' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], {"$undefined": true}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], -7.5], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], 0.1], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], 0.30000000000000004], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], 1e+21], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], 1e-07], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], 5e-324], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], 1.7976931348623157e+308], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], 9007199254740992.0], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "total_derivative_position_value", "args": [[null, ["a", 1]], {"$num": "-0"}], "error": "AttributeError: 'NoneType' object has no attribute 'quantity'"}
+{"fn": "calculate_required_margin", "args": [1, {"$float": "1000.0"}, 0.17], "ok": {"$float": "17000000.0"}}
+{"fn": "calculate_unrealized_pnl", "args": ["LONG", 1, {"$float": "1000.0"}, {"$float": "1010.0"}], "ok": {"$float": "1000000.0"}}
+{"fn": "calculate_unrealized_pnl", "args": ["SHORT", 1, {"$float": "1000.0"}, {"$float": "1010.0"}], "ok": {"$float": "-1000000.0"}}
+{"fn": "calculate_unrealized_pnl", "args": ["SHORT", 1, {"$float": "1010.0"}, {"$float": "1000.0"}], "ok": {"$float": "1000000.0"}}
+{"fn": "calculate_unrealized_pnl", "args": ["INVALID", 1, {"$float": "1000.0"}, {"$float": "1010.0"}], "error": "SimulationError: Unknown position side: INVALID"}
+{"fn": "check_margin_status", "args": [{"$float": "20000000.0"}, {"$float": "100000000.0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$float": "13000000.0"}, {"$float": "100000000.0"}], "ok": "SAFE"}
+{"fn": "check_margin_status", "args": [{"$float": "12000000.0"}, {"$float": "100000000.0"}], "ok": "CALL_MARGIN"}
+{"fn": "check_margin_status", "args": [{"$float": "9000000.0"}, {"$float": "100000000.0"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$float": "5000000.0"}, {"$float": "100000000.0"}], "ok": "FORCE_LIQUIDATION"}
+{"fn": "check_margin_status", "args": [{"$float": "50000000.0"}, {"$float": "0.0"}], "ok": "SAFE"}
+{"fn": "total_derivative_position_value", "args": [[]], "ok": {"$float": "0.0"}}

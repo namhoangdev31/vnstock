@@ -1,0 +1,248 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/Volumes/developer101/code/vnstock/backend",
+  "unit": "app/domains/iboard/domain/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "domain-rs",
+  "exports": [
+    {
+      "name": "safe_num",
+      "file": "app/domains/iboard/domain/policy.py",
+      "line": 22,
+      "params": [
+        {
+          "name": "v",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "classify_price_status",
+      "file": "app/domains/iboard/domain/policy.py",
+      "line": 30,
+      "params": [
+        {
+          "name": "last",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "ceil_p",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "flr_p",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "chg",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "build_order_book_levels",
+      "file": "app/domains/iboard/domain/policy.py",
+      "line": 43,
+      "params": [
+        {
+          "name": "quote_row",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "side",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "scale",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "1.0"
+        }
+      ],
+      "returns": "OrderBookLevel[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parse_live_price_block",
+      "file": "app/domains/iboard/domain/policy.py",
+      "line": 57,
+      "params": [
+        {
+          "name": "quote_row",
+          "ts_type": "unknown",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "is_derivatives",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parse_eod_price_block",
+      "file": "app/domains/iboard/domain/policy.py",
+      "line": 111,
+      "params": [
+        {
+          "name": "rows",
+          "ts_type": "StockOHLCVDaily[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "exchange",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"HOSE\""
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "make_stock_row",
+      "file": "app/domains/iboard/domain/policy.py",
+      "line": 182,
+      "params": [
+        {
+          "name": "symbol",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "exchange",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "blk",
+          "ts_type": "Record<string, unknown>",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "sparkline",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "category",
+          "ts_type": "string",
+          "optional": true,
+          "rest": false,
+          "default": "\"listed\""
+        },
+        {
+          "name": "sector",
+          "ts_type": "string | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "expiry_date",
+          "ts_type": "string | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "IBoardStockRow",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_market_breadth",
+      "file": "app/domains/iboard/domain/policy.py",
+      "line": 230,
+      "params": [
+        {
+          "name": "today_bars",
+          "ts_type": "Record<string, StockOHLCVDaily>",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "prev_bars",
+          "ts_type": "Record<string, StockOHLCVDaily>",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "subset",
+          "ts_type": "set",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "is_hnx",
+          "ts_type": "boolean",
+          "optional": true,
+          "rest": false,
+          "default": "False"
+        }
+      ],
+      "returns": "IBoardIndexBreadth",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "end_state": "replace"
+}

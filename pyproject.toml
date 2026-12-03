@@ -34,8 +34,15 @@ extend-ignore-re = [
 alls = "alls"
 
 [tool.uv.workspace]
-members = ["backend"]
+members = ["packages/vnstock-py-bridge"]
 
-[[tool.uv.index]]
-name = "vnstocks"
-url = "https://vnstocks.com/api/simple"
+[tool.uv]
+environments = [
+  "sys_platform == 'darwin'",
+  "sys_platform == 'linux'",
+]
+
+[tool.uv.sources]
+vnai = { path = "packages/vnstock-py-bridge/vendor/vnai-2.6.2-py3-none-any.whl" }
+vnstock = { path = "packages/vnstock-py-bridge/vendor/vnstock-4.0.8-py3-none-any.whl" }
+vnstock-ezchart = { path = "packages/vnstock-py-bridge/vendor/vnstock_ezchart-1.0.2-py3-none-any.whl" }

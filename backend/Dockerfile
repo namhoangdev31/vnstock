@@ -1,55 +1,28 @@
-FROM node:22-slim AS frontend-build
+FROM rust:1-bookworm AS rust-build
 
-WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    pkg-config libssl-dev \
+    && rm -rf /var/lib/apt/lists/*
 
-ENV PNPM_HOME="/pnpm"
-ENV PATH="$PNPM_HOME:$PATH"
-RUN corepack enable
+WORKDIR /build
+COPY backend/Cargo.toml backend/Cargo.lock /build/
+COPY backend/src /build/src/
+COPY backend/migrations /build/migrations/
 
-COPY package.json pnpm-lock.yaml pnpm-workspace.yaml /app/
-COPY packages /app/packages/
-COPY frontend /app/frontend/
-
-RUN pnpm install --filter frontend... --frozen-lockfile
-
-WORKDIR /app/packages/dnse
-RUN pnpm run build
-
-WORKDIR /app/frontend
-
-ARG VITE_API_URL=
-
-RUN pnpm run build
+RUN cargo build --release
 
 
-FROM python:3.14
+FROM debian:bookworm-slim
 
-ENV PYTHONUNBUFFERED=1
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates tzdata \
+    && rm -rf /var/lib/apt/lists/*
+
 ENV TZ=Asia/Ho_Chi_Minh
-
-COPY --from=ghcr.io/astral-sh/uv:0.9.26 /uv /uvx /bin/
-
-ENV UV_COMPILE_BYTECODE=1
-ENV UV_LINK_MODE=copy
-
-WORKDIR /app/
-
-ENV PATH="/app/.venv/bin:$PATH"
-
-RUN --mount=type=cache,target=/root/.cache/uv \
-    --mount=type=bind,source=uv.lock,target=uv.lock \
-    --mount=type=bind,source=pyproject.toml,target=pyproject.toml \
-    uv sync --frozen --no-install-workspace --package app
-
-COPY ./backend/scripts /app/backend/scripts
-COPY ./backend/pyproject.toml ./backend/alembic.ini /app/backend/
-COPY ./backend/app /app/backend/app
-
-RUN --mount=type=cache,target=/root/.cache/uv \
-    --mount=type=bind,source=uv.lock,target=uv.lock \
-    --mount=type=bind,source=pyproject.toml,target=pyproject.toml \
-    uv sync --frozen --package app
+ENV RUST_LISTEN_ADDR=0.0.0.0:8000
 
 WORKDIR /app/backend/
+COPY ./backend/migrations /app/backend/migrations
+COPY --from=rust-build /build/target/release/vistocks-backend /usr/local/bin/vistocks-backend
 
-CMD ["fastapi", "run", "--workers", "4", "app/main.py"]
+CMD ["vistocks-backend", "serve"]

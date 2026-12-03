@@ -1,0 +1,988 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/Volumes/developer101/code/vnstock/backend",
+  "unit": "app/domains/quant/domain/indicators.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "quant-indicators-rs",
+  "exports": [
+    {
+      "name": "compute_rsi",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 14,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "period",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "14"
+        }
+      ],
+      "returns": "number | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_macd",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 55,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fast",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "12"
+        },
+        {
+          "name": "slow",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "26"
+        },
+        {
+          "name": "signal",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "9"
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_bollinger_bands",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 82,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "period",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "20"
+        },
+        {
+          "name": "num_std",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "2.0"
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_atr",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 119,
+      "params": [
+        {
+          "name": "highs",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "lows",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "period",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "14"
+        }
+      ],
+      "returns": "number | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_vwap",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 149,
+      "params": [
+        {
+          "name": "prices",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "volumes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_parkinson_volatility",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 168,
+      "params": [
+        {
+          "name": "highs",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "lows",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "trading_days",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "252"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_historical_volatility",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 200,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "trading_days",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "252"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_camarilla_pivots",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 222,
+      "params": [
+        {
+          "name": "high",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "low",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "close",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_zscore",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 250,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "mean",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "std",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_rsi_smooth",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 257,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "period",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "14"
+        }
+      ],
+      "returns": "number | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detect_market_regime",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 277,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "highs",
+          "ts_type": "number[] | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "lows",
+          "ts_type": "number[] | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        },
+        {
+          "name": "window",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "14"
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_sma",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 352,
+      "params": [
+        {
+          "name": "values",
+          "ts_type": "(number | int)[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "period",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "20"
+        }
+      ],
+      "returns": "number | undefined",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_roc",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 364,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "period",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "10"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_linear_regression_slope",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 380,
+      "params": [
+        {
+          "name": "values",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "window",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "10"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_adaptive_zscore",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 415,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "series",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "window",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "60"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_entropy",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 444,
+      "params": [
+        {
+          "name": "distribution",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_exponential_smoothing",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 471,
+      "params": [
+        {
+          "name": "values",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "alpha",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.3"
+        }
+      ],
+      "returns": "number[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_linear_regression_slope_v2",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 497,
+      "params": [
+        {
+          "name": "values",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "window",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "10"
+        }
+      ],
+      "returns": "Record<string, number | boolean>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalize_flow_robust",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 565,
+      "params": [
+        {
+          "name": "current_val",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "history_vals",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "fallback_scale",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "1_000_000_000.0"
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_historical_volatility_v2",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 600,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "trading_days",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "252"
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detect_support_resistance",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 639,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "order",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "5"
+        },
+        {
+          "name": "n_levels",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "3"
+        }
+      ],
+      "returns": "Record<string, number[]>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detect_market_regime_gmm",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 684,
+      "params": [
+        {
+          "name": "closes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "window",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "60"
+        },
+        {
+          "name": "n_regimes",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "3"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_adf_stationarity",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 782,
+      "params": [
+        {
+          "name": "basis_series",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "significance_level",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.05"
+        },
+        {
+          "name": "min_observations",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "20"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_garch_volatility",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 820,
+      "params": [
+        {
+          "name": "returns",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "trading_days",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "252"
+        },
+        {
+          "name": "min_observations",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "30"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_basis_zscore_scipy",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 877,
+      "params": [
+        {
+          "name": "futures_price",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "spot_index_price",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "historical_basis",
+          "ts_type": "number[] | undefined",
+          "optional": true,
+          "rest": false,
+          "default": "None"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "simulate_t1_qmc_sobol",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 954,
+      "params": [
+        {
+          "name": "current_price",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "conditional_vol",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "drift",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.0"
+        },
+        {
+          "name": "degrees_of_freedom",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "6.0"
+        },
+        {
+          "name": "n_paths",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "1024"
+        },
+        {
+          "name": "price_limit_pct",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.07"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "predict_atc_lgbm",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 995,
+      "params": [
+        {
+          "name": "current_price",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "basis_zscore",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "order_imbalance",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.0"
+        },
+        {
+          "name": "fii_net_flow",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.0"
+        },
+        {
+          "name": "vwap_diff",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.0"
+        },
+        {
+          "name": "volatility",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.15"
+        },
+        {
+          "name": "price_limit_pct",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.07"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "simulate_monte_carlo_scipy",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 1050,
+      "params": [
+        {
+          "name": "current_price",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "volatility",
+          "ts_type": "number",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "n_simulations",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "1000"
+        },
+        {
+          "name": "seed",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "42"
+        },
+        {
+          "name": "n_steps",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "8"
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_t2_pressure_scipy",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 1166,
+      "params": [
+        {
+          "name": "daily_volumes",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "baseline_ma_window",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "20"
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compute_engine_correlation",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 1230,
+      "params": [
+        {
+          "name": "e1_history",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "e2_history",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "e3_history",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "optimize_engine_weights_from_errors",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 1272,
+      "params": [
+        {
+          "name": "e1_errors",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "e2_errors",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "e3_errors",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "decay",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.95"
+        }
+      ],
+      "returns": "Record<string, number>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "float_tolerance": 1e-9,
+  "end_state": "replace"
+}

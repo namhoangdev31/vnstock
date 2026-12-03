@@ -1,0 +1,226 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "/Volumes/developer101/code/vnstock/backend",
+  "unit": "app/domains/quant/domain/indicators.py",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "compute-adf-stationarity-rs",
+  "exports": [
+    {
+      "name": "compute_adf_stationarity",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 782,
+      "params": [
+        {
+          "name": "basis_series",
+          "ts_type": "number[]",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "significance_level",
+          "ts_type": "number",
+          "optional": true,
+          "rest": false,
+          "default": "0.05"
+        },
+        {
+          "name": "min_observations",
+          "ts_type": "int",
+          "optional": true,
+          "rest": false,
+          "default": "20"
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "compute_rsi",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 14,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_macd",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 55,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_bollinger_bands",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 82,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_atr",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 119,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_vwap",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 149,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_parkinson_volatility",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 168,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_historical_volatility",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 200,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_camarilla_pivots",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 222,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_zscore",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 250,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_rsi_smooth",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 257,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "detect_market_regime",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 277,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_sma",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 352,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_roc",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 364,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_linear_regression_slope",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 380,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_adaptive_zscore",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 415,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_entropy",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 444,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_exponential_smoothing",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 471,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_linear_regression_slope_v2",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 497,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "normalize_flow_robust",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 565,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_historical_volatility_v2",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 600,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "detect_support_resistance",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 639,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "detect_market_regime_gmm",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 684,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_garch_volatility",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 820,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_basis_zscore_scipy",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 877,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "simulate_t1_qmc_sobol",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 954,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "predict_atc_lgbm",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 995,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "simulate_monte_carlo_scipy",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 1050,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_t2_pressure_scipy",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 1166,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "compute_engine_correlation",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 1230,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    },
+    {
+      "name": "optimize_engine_weights_from_errors",
+      "file": "app/domains/quant/domain/indicators.py",
+      "line": 1272,
+      "reason": "not hot in the profiled run; `go` ports one function"
+    }
+  ],
+  "float_tolerance": 1e-12
+}

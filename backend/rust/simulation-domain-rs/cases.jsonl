@@ -1,0 +1,324 @@
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, {"$undefined": true}, -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [42.0, {"$num": "Infinity"}, 100, {"$undefined": true}, {"$undefined": true}], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [42.0, {"$num": "NaN"}, 255, "ΣΊΣΥΦΟΣabc", -100], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [2147483648, 1000, 1, {"$undefined": true}, 100], "ok": {"$float": "-214748264800.0"}}
+{"fn": "derivative_pnl", "args": [100.0, 0.0, -2147483648, "a", -2147483648], "ok": {"$float": "-4.611686018427388e+20"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 42.0, 7, "hello", -1], "ok": {"$float": "-294.0"}}
+{"fn": "derivative_pnl", "args": [100.0, {"$num": "NaN"}, 2147483647, "﻿bom", 2], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, {"$num": "Infinity"}, 7, "hello", {"$undefined": true}], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [-1.0, 0.5, 9223372036854775807, "a😀b😀c", -100], "ok": {"$float": "-1.3835058055282164e+21"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 9007199254740992.0, -100, "a", 2147483647], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [2.0, 10.0, 9223372036854775807, "", -100], "ok": {"$float": "-7.378697629483821e+21"}}
+{"fn": "derivative_pnl", "args": [10, 0.5, 7, "é", -100], "ok": {"$float": "6650.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-Infinity"}, 10.0, 7, "a😀b😀cemoji 👍🏽 mix"], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [0.0, -2.5, 2, {"$undefined": true}, 42], "ok": {"$float": "-210.0"}}
+{"fn": "derivative_pnl", "args": [1000000.0, 100.0, 0, "ΣΊΣΥΦΟΣ", -2147483648], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [42, -1, -2147483648, "İstanbulemoji 👍🏽 mix", 7], "ok": {"$float": "646392578048.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 0.5, 42, "ab", 2147483647], "ok": {"$float": "-8.123981504027284e+26"}}
+{"fn": "derivative_pnl", "args": [-2.5, 0.5, 9223372036854775807, {"$undefined": true}, {"$undefined": true}], "ok": {"$float": "2.767011611056433e+24"}}
+{"fn": "derivative_pnl", "args": [2147483648.0, 9007199254740992.0, 2147483647, "HELLO", 0], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 3, 100, {"$undefined": true}, 1], "ok": {"$float": "300.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 10.0, 7, {"$undefined": true}, 0], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, 10.0, 0, {"$undefined": true}, 9223372036854775807], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 10.0, 1, "Hello World", 255], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [0.5, 3, -1], "ok": {"$float": "-250000.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, -2.5, 255, "ΣΊΣΥΦΟΣ"], "ok": {"$float": "-2.2968358099589536e+23"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 10.0, 255, {"$undefined": true}, -100], "ok": {"$float": "-255000.0"}}
+{"fn": "derivative_pnl", "args": [1.0, {"$num": "-Infinity"}, 0, "ΣΊΣΥΦΟΣ", 100], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 42, 1, "a😀b😀c", 9223372036854775807], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [-1.0, 2.0, -2147483648, "./x/**/*.json", 1], "ok": {"$float": "-6442450944.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, {"$num": "-Infinity"}, 9223372036854775807, ":", 2], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [100.0, 100.0, -100, "emoji 👍🏽 mix", 1], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 0, 0, "日本語のテキスト", -2147483648], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [0.5, 3.0, 100, {"$undefined": true}, -1], "ok": {"$float": "-250.0"}}
+{"fn": "derivative_pnl", "args": [0.0, 1000000.0, 100, {"$undefined": true}, 9223372036854775807], "ok": {"$float": "9.223372036854776e+26"}}
+{"fn": "derivative_pnl", "args": [0.0, -2.5, 7, "trailing."], "ok": {"$float": "-1750000.0"}}
+{"fn": "derivative_pnl", "args": [42, 2, -100, "a", -100], "ok": {"$float": "-400000.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-Infinity"}, 100.0, 1, "", 2], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 1.0, 255, "src/a/b.ts", -100], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, -2.5, 255, "", 0], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [2147483648, 1000000, -2147483648, "ns:key.path", {"$undefined": true}], "ok": {"$float": "4.609538534779388e+23"}}
+{"fn": "derivative_pnl", "args": [100.0, 3.0, 42, "atab\tseparated", 1], "ok": {"$float": "-4074.0"}}
+{"fn": "derivative_pnl", "args": [0.5, 9007199254740992.0, -1], "ok": {"$float": "-9.007199254740992e+20"}}
+{"fn": "derivative_pnl", "args": [0.0, 0.5, 1, {"$undefined": true}, -1], "ok": -0.5}
+{"fn": "derivative_pnl", "args": [2147483648, 0, 2147483647, "İstanbula.b.c", -2147483648], "ok": {"$float": "9.903520309671356e+27"}}
+{"fn": "derivative_pnl", "args": [-1.0, {"$num": "-0"}, -1, {"$undefined": true}, 7], "ok": {"$float": "-7.0"}}
+{"fn": "derivative_pnl", "args": [1000000.0, 0.0, 1, "trailing."], "ok": {"$float": "-100000000000.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, -2.5, -100, "", 2], "ok": {"$float": "500.0"}}
+{"fn": "derivative_pnl", "args": [42, -2.5, 100, {"$undefined": true}, 0], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [100.0, 2.0, 100, "ahello", {"$undefined": true}], "ok": {"$float": "-980000000.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 2.0, -100, {"$undefined": true}, -100], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, {"$num": "-0"}, 0, {"$undefined": true}, 255], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [42, 10, 1, "line1\nline2key_name-1", -1], "ok": {"$float": "32.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 1.0, -100, "key_name-1{name} has {count} items", {"$undefined": true}], "ok": {"$float": "-35000000.0"}}
+{"fn": "derivative_pnl", "args": [-1.0, {"$num": "-0"}, 42, "Hello Worldab", 42], "ok": {"$float": "1764.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 0.5, 9223372036854775807, "HELLO", 2], "ok": {"$float": "5.5340232221128655e+19"}}
+{"fn": "derivative_pnl", "args": [1000, 2147483648, 9223372036854775807, "hello world", {"$undefined": true}], "ok": {"$float": "1.9807031405194048e+33"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, -2.5, -1, {"$undefined": true}, 2], "ok": {"$float": "5.0"}}
+{"fn": "derivative_pnl", "args": [2147483648.0, 1000000.0, 42, "emoji 👍🏽 mix", {"$undefined": true}], "ok": {"$float": "-9015231321600000.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-Infinity"}, -2.5, 2147483647, "", 1], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, {"$num": "Infinity"}, 1, "a😀b😀c", 2147483647], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 42.0, 9223372036854775807, "ns:key.path", 0], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [42.0, 0.5, 2, "İstanbul", 7], "ok": {"$float": "-581.0"}}
+{"fn": "derivative_pnl", "args": [100.0, -1.0, 2, {"$undefined": true}, 9223372036854775807], "ok": {"$float": "-1.8631211514446647e+21"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 10, 1, "line1\nline2", 2147483647], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 0.0, 1, {"$undefined": true}, 100], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, {"$num": "-Infinity"}, -2147483648, "key_name-1", -100], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, -2.5, 42, "", 42], "ok": {"$float": "-4410.0"}}
+{"fn": "derivative_pnl", "args": [1000000, {"$num": "-Infinity"}, -100, {"$undefined": true}, 255], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [0.5, 100.0, 42, "﻿bom./x/**/*.json", 2], "ok": {"$float": "8358.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, 42.0, 100, "./x/**/*.jsonemoji 👍🏽 mix", -1], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [10.0, 2147483648.0, 9223372036854775807, {"$undefined": true}, 2], "ok": {"$float": "3.961408107266473e+28"}}
+{"fn": "derivative_pnl", "args": [100, {"$num": "-0"}, 7, "HELLO", 2147483647], "ok": {"$float": "-1503238552900.0"}}
+{"fn": "derivative_pnl", "args": [100.0, {"$num": "NaN"}, -2147483648, {"$undefined": true}, 100], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [1000.0, {"$num": "-Infinity"}, -2147483648], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [1000.0, {"$num": "-Infinity"}, 2, "./x/**/*.json"], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, -1, 1, "ünïcödéline1\nline2", -1], "ok": {"$float": "9007199254740992.0"}}
+{"fn": "derivative_pnl", "args": [-1.0, {"$num": "-0"}, 2147483647, "é", 255], "ok": {"$float": "547608329985.0"}}
+{"fn": "derivative_pnl", "args": [-1.0, 1000000.0, 255, "", -2147483648], "ok": {"$float": "-5.4760887784833024e+17"}}
+{"fn": "derivative_pnl", "args": [-2.5, 1000.0, 100], "ok": {"$float": "10025000000.0"}}
+{"fn": "derivative_pnl", "args": [2147483648, {"$num": "-Infinity"}, 0, {"$undefined": true}, -100], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, 10.0, 0, "é", 42], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [1000000.0, 3.0, -1, "hello worldİstanbul", -100], "ok": {"$float": "-99999700.0"}}
+{"fn": "derivative_pnl", "args": [10.0, 1000.0, 42, "src/a/b.ts", 100], "ok": {"$float": "4158000.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 3, -2147483648, "a..b", 2], "ok": {"$float": "3.868562622766812e+25"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 1000000.0, 1, "tab\tseparated", -1], "ok": {"$float": "9007199253740992.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 3.0, -2147483648, {"$undefined": true}, {"$undefined": true}], "ok": {"$float": "-1181116006400000.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 1000.0, -1, {"$undefined": true}, 42], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [-2.5, 42, 7, {"$undefined": true}, 7], "ok": 2180.5}
+{"fn": "derivative_pnl", "args": [2.0, 0.5, 2, {"$undefined": true}, 100], "ok": {"$float": "-300.0"}}
+{"fn": "derivative_pnl", "args": [-1.0, 0.0, 1, {"$undefined": true}, 2147483647], "ok": {"$float": "2147483647.0"}}
+{"fn": "derivative_pnl", "args": [3.0, 2.0, 7, "src/a/b.ts", 42], "ok": {"$float": "-294.0"}}
+{"fn": "derivative_pnl", "args": [1, {"$num": "-0"}, 7, "hello", 0], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [1.0, 3.0, 7, "emoji 👍🏽 mix", 7], "ok": {"$float": "98.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, 2.0, -100, "é", 100], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [-1.0, -2.5, -1, {"$undefined": true}, 100], "ok": {"$float": "150.0"}}
+{"fn": "derivative_pnl", "args": [10, 0, 42, "emoji 👍🏽 mixa:b:c", {"$undefined": true}], "ok": {"$float": "-42000000.0"}}
+{"fn": "derivative_pnl", "args": [0.0, -2.5, 0, "key_name-1tab\tseparated", 2147483647], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [10.0, -1.0, 0, "a😀b😀c", 7], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, {"$num": "Infinity"}, 7, "a:b:c", -2147483648], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, {"$num": "Infinity"}, 7, "ΣΊΣΥΦΟΣünïcödé", 0], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [2.0, {"$num": "Infinity"}, 1, "src/a/b.ts", 100], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [100.0, {"$num": "-Infinity"}, 0, "ünïcödéa:b:c", 9223372036854775807], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [-1.0, {"$num": "-Infinity"}, 100, "ΣΊΣΥΦΟΣ", 7], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [0.5, 0.5, -100, "./x/**/*.json", 0], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 1000.0, -100, "hello world  padded  ", -2147483648], "ok": {"$float": "214748364800000.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, -2.5, 1, ":", 2], "ok": {"$float": "-1.8014398509481988e+16"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, -1.0, 0, {"$undefined": true}, -1], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 100, 9223372036854775807, "key_name-1", 42], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [1000.0, 100.0, -1, {"$undefined": true}, 7], "ok": {"$float": "6300.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 0.0, 1, "src/a/b.ts", 255], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [0.0, 1.0, 9223372036854775807, ":./x/**/*.json", {"$undefined": true}], "ok": {"$float": "9.223372036854776e+23"}}
+{"fn": "derivative_pnl", "args": [2, -2.5, 2, "ΣΊΣΥΦΟΣ", 0], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-Infinity"}, 2.0, 1, "😀"], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [1.0, {"$num": "-0"}, 9223372036854775807, "abc", -2147483648], "ok": {"$float": "1.9807040628566084e+28"}}
+{"fn": "derivative_pnl", "args": [0.5, 2147483648.0, 0, "a.b.c", {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [0, 3, 1, ":key_name-1", 100], "ok": {"$float": "300.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 1000000.0, 9223372036854775807, ".leading", 0], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [1.0, -2.5, 9223372036854775807, "Hello World./x/**/*.json", 9223372036854775807], "ok": {"$float": "-2.9774707105582116e+38"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 100.0, 7, "é", 2], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [-1, {"$num": "Infinity"}, 1, "Hello World﻿bom", 9223372036854775807], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [-2.5, 1000.0, 7, "Hello World", 100], "ok": {"$float": "701750.0"}}
+{"fn": "derivative_pnl", "args": [2147483648.0, 2147483648.0, 100, "İstanbul", -100], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 42.0, 255, "hello", 2147483647], "ok": {"$float": "-4.932417341730828e+27"}}
+{"fn": "derivative_pnl", "args": [2, {"$num": "-Infinity"}, 2147483647, "", {"$undefined": true}], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [100.0, {"$num": "Infinity"}, 2, {"$undefined": true}, 42], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [0.0, {"$num": "Infinity"}, -100, "hellokey_name-1", 100], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, {"$num": "Infinity"}, 2, "a", 2147483647], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [2, {"$num": "-Infinity"}, 9223372036854775807, "", 7], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-Infinity"}, 42.0, 9223372036854775807, "日本語のテキスト", 255], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [2147483648.0, {"$num": "-Infinity"}, 255, "İstanbul", -2147483648], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 2147483648.0, 7, {"$undefined": true}, 255], "ok": {"$float": "3833258311680.0"}}
+{"fn": "derivative_pnl", "args": [3, 100, 42, "HELLOa😀b😀c", {"$undefined": true}], "ok": {"$float": "407400000.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 1.0, -1, {"$undefined": true}, {"$undefined": true}], "ok": {"$float": "9.007199254740991e+20"}}
+{"fn": "derivative_pnl", "args": [3.0, 10.0, -100, "İstanbul", -2147483648], "ok": {"$float": "1503238553600.0"}}
+{"fn": "derivative_pnl", "args": [10.0, -2.5, 9223372036854775807, "{name} has {count} items", {"$undefined": true}], "ok": {"$float": "-1.152921504606847e+25"}}
+{"fn": "derivative_pnl", "args": [3, -1, 9223372036854775807, {"$undefined": true}], "ok": {"$float": "-3.6893488147419103e+24"}}
+{"fn": "derivative_pnl", "args": [0.5, 3.0, 7, "﻿bom", {"$undefined": true}], "ok": {"$float": "1750000.0"}}
+{"fn": "derivative_pnl", "args": [0.5, 0.0, 0, "hello world", -1], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [0.5, 9007199254740992.0, 255, ""], "ok": {"$float": "2.296835809958953e+23"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, {"$num": "-0"}, 1, "İstanbul", -2147483648], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [0.0, 1.0, 7, "é", 7], "ok": {"$float": "49.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 1.0, 42, "Hello World"], "ok": {"$float": "14700000.0"}}
+{"fn": "derivative_pnl", "args": [0.0, 3.0, -2147483648, "line1\nline2a", -1], "ok": {"$float": "6442450944.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, 0.5, 100, "a:b:c", 0], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, {"$num": "NaN"}, 9223372036854775807, "straße", 9223372036854775807], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, 42.0, 100, "a😀b😀c", {"$undefined": true}], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [1.0, {"$num": "-Infinity"}, 42, "İstanbul", {"$undefined": true}], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [10, {"$num": "-0"}, 1, ":", {"$undefined": true}], "ok": {"$float": "-1000000.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 9007199254740992.0, -1, "ab", {"$undefined": true}], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [1000000.0, 42.0, 9223372036854775807, "abc"], "ok": {"$float": "-9.222984655229228e+29"}}
+{"fn": "derivative_pnl", "args": [2.0, {"$num": "-0"}, 0], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [1000000, 9007199254740992.0, 2, "src/a/b.ts", 42], "ok": {"$float": "7.566047373142433e+17"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, {"$num": "Infinity"}, 100, "ünïcödé", 42], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [100.0, {"$num": "-0"}, 2147483647, {"$undefined": true}, 2], "ok": {"$float": "-429496729400.0"}}
+{"fn": "derivative_pnl", "args": [100.0, 3.0, 9223372036854775807, "abc"], "ok": {"$float": "-8.946670875749133e+25"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 0, 7, "日本語のテキスト", 7], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [10.0, 1.0, -2147483648, "ab", 255], "ok": {"$float": "4928474972160.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 0.5, 2147483647, {"$undefined": true}, 2147483647], "ok": {"$float": "2.3058430070662103e+18"}}
+{"fn": "derivative_pnl", "args": [3.0, -2.5, 9223372036854775807, {"$undefined": true}, 42], "ok": {"$float": "-2.1305989405134532e+21"}}
+{"fn": "derivative_pnl", "args": [100, 0, 7, "ab", 100], "ok": {"$float": "-70000.0"}}
+{"fn": "derivative_pnl", "args": [3.0, 1000.0, 0, {"$undefined": true}, 42], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, 3.0, 2, "ns:key.path", 7], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [1000000.0, {"$num": "-Infinity"}, 9223372036854775807, "Hello World"], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-Infinity"}, -2.5, 100, ".leading"], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [42.0, 42.0, 1, "ns:key.path", -2147483648], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [2147483648.0, {"$num": "NaN"}, 42, "abc", 100], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [1000000.0, 1000000.0, 9223372036854775807, "src/a/b.ts", -2147483648], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [3, -2.5, 2, "HELLO", 2147483647], "ok": {"$float": "-23622320117.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 3.0, 9223372036854775807, {"$undefined": true}, {"$undefined": true}], "ok": {"$float": "-8.307674973655722e+39"}}
+{"fn": "derivative_pnl", "args": [1000.0, 2147483648.0, 7, {"$undefined": true}, 0], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, {"$num": "NaN"}, 0, ".leading"], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [1, 9007199254740992.0, 2, "😀日本語のテキスト", 2], "ok": {"$float": "3.6028797018963964e+16"}}
+{"fn": "derivative_pnl", "args": [1000000.0, -1.0, 2, "  padded  ", 255], "ok": {"$float": "-510000510.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 2147483648.0, -1, "tab\tseparated", -100], "ok": {"$float": "214748364800.0"}}
+{"fn": "derivative_pnl", "args": [10.0, 2147483648.0, 42, "tab\tseparated", 7], "ok": {"$float": "631360189572.0"}}
+{"fn": "derivative_pnl", "args": [2, {"$num": "Infinity"}, 42, "ünïcödéa:b:c"], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 9007199254740992.0, 2, "src/a/b.tsabc", {"$undefined": true}], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 10.0, 42, "{name} has {count} items", -100], "ok": {"$float": "3.7830236869912125e+19"}}
+{"fn": "derivative_pnl", "args": [{"$num": "Infinity"}, 2.0, 0, {"$undefined": true}, {"$undefined": true}], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [0.5, {"$num": "NaN"}, 7, "İstanbul", {"$undefined": true}], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [-2.5, 1000.0, 0, "line1\nline2", 100], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [100.0, 3.0, 2, "trailing.", -1], "ok": {"$float": "194.0"}}
+{"fn": "derivative_pnl", "args": [42.0, 9007199254740992.0, 2, "hello world", -2147483648], "ok": {"$float": "-3.8685626227667953e+25"}}
+{"fn": "derivative_pnl", "args": [{"$num": "NaN"}, -1, 100, {"$undefined": true}, 1], "ok": {"$num": "NaN"}}
+{"fn": "derivative_pnl", "args": [2.0, -1.0, 9223372036854775807, "straße", 9223372036854775807], "ok": {"$float": "-2.5521177519070385e+38"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 0.5, -1, ".leading", 2], "ok": {"$float": "1.8014398509481984e+16"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 42.0, 2, "ΣΊΣΥΦΟΣ", 9223372036854775807], "ok": {"$float": "-1.6615349947311371e+35"}}
+{"fn": "derivative_pnl", "args": [3, -2.5, 42, "hello world{name} has {count} items", -1], "ok": {"$float": "231.0"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-Infinity"}, 10.0, 7, "emoji 👍🏽 mix", 2], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [1000000.0, 2.0, 255, {"$undefined": true}, 2], "ok": {"$float": "-509998980.0"}}
+{"fn": "derivative_pnl", "args": [2.0, {"$num": "Infinity"}, 9223372036854775807, "emoji 👍🏽 mix", 2], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [1, 2, -1, "日本語のテキスト", 0], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [0.5, 2147483648.0, 255, {"$undefined": true}, 100], "ok": {"$float": "54760833011250.0"}}
+{"fn": "derivative_pnl", "args": [1000.0, 9007199254740992.0, -100], "ok": {"$float": "-9.007199254739992e+22"}}
+{"fn": "derivative_pnl", "args": [-1.0, -2.5, 9223372036854775807], "ok": {"$float": "-1.3835058055282164e+24"}}
+{"fn": "derivative_pnl", "args": [2, {"$num": "-0"}, 255, "😀", 9223372036854775807], "ok": {"$float": "-4.7039197387959357e+21"}}
+{"fn": "derivative_pnl", "args": [100.0, 9007199254740992.0, -100, "abc", {"$undefined": true}], "ok": {"$float": "-9.007199254740891e+22"}}
+{"fn": "derivative_pnl", "args": [1000.0, -1.0, -100, "ΣΊΣΥΦΟΣ", 42], "ok": {"$float": "4204200.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 2147483648.0, 255, "helloa..b", -1], "ok": -547608330877.5}
+{"fn": "derivative_pnl", "args": [1, -2.5, -2147483648, "straße", 42], "ok": {"$float": "315680096256.0"}}
+{"fn": "derivative_pnl", "args": [-7.5, 100.0, 42, {"$undefined": true}, -100], "ok": {"$float": "-451500.0"}}
+{"fn": "derivative_pnl", "args": [0.1, 100.0, 42, {"$undefined": true}, -100], "ok": {"$float": "-419580.0"}}
+{"fn": "derivative_pnl", "args": [0.30000000000000004, 100.0, 42, {"$undefined": true}, -100], "ok": -418740.00000000006}
+{"fn": "derivative_pnl", "args": [1e+21, 100, 42, {"$undefined": true}, -100], "ok": {"$float": "4.1999999999999997e+24"}}
+{"fn": "derivative_pnl", "args": [1e-07, 100.0, 42, {"$undefined": true}, -100], "ok": -419999.99958}
+{"fn": "derivative_pnl", "args": [5e-324, 100.0, 42, {"$undefined": true}, -100], "ok": {"$float": "-420000.0"}}
+{"fn": "derivative_pnl", "args": [1.7976931348623157e+308, 100.0, 42, {"$undefined": true}, -100], "ok": {"$num": "Infinity"}}
+{"fn": "derivative_pnl", "args": [9007199254740992.0, 100, 42, {"$undefined": true}, -100], "ok": {"$float": "3.783023686991174e+19"}}
+{"fn": "derivative_pnl", "args": [{"$num": "-0"}, 100.0, 42, {"$undefined": true}, -100], "ok": {"$float": "-420000.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, -7.5, 42, {"$undefined": true}, -100], "ok": {"$float": "21000.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 0.1, 42, {"$undefined": true}, -100], "ok": {"$float": "-10920.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 0.30000000000000004, 42, {"$undefined": true}, -100], "ok": {"$float": "-11760.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 1e+21, 42, {"$undefined": true}, -100], "ok": {"$float": "-4.1999999999999997e+24"}}
+{"fn": "derivative_pnl", "args": [-2.5, 1e-07, 42, {"$undefined": true}, -100], "ok": -10500.000419999998}
+{"fn": "derivative_pnl", "args": [-2.5, 5e-324, 42, {"$undefined": true}, -100], "ok": {"$float": "-10500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 1.7976931348623157e+308, 42, {"$undefined": true}, -100], "ok": {"$num": "-Infinity"}}
+{"fn": "derivative_pnl", "args": [-2.5, 9007199254740992.0, 42, {"$undefined": true}, -100], "ok": {"$float": "-3.7830236869912175e+19"}}
+{"fn": "derivative_pnl", "args": [-2.5, {"$num": "-0"}, 42, {"$undefined": true}, -100], "ok": {"$float": "-10500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, -7, {"$undefined": true}, -100], "ok": {"$float": "71750.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, -1, {"$undefined": true}, -100], "ok": {"$float": "10250.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 0, {"$undefined": true}, -100], "ok": {"$num": "-0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 2147483648, {"$undefined": true}, -100], "ok": {"$float": "-22011707392000.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, -2147483649, {"$undefined": true}, -100], "ok": {"$float": "22011707402250.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, 9007199254740993, {"$undefined": true}, -100], "ok": {"$float": "-9.232379236109517e+19"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 9223372036854775807, {"$undefined": true}, -100], "ok": {"$float": "-9.453956337776145e+22"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, -9223372036854775808, {"$undefined": true}, -100], "ok": {"$float": "9.453956337776145e+22"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "héllo wörld", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, 42, "👍🏽 thumbs", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "日本語", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "é", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, 42, "İstanbul", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "straße", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "ılık ırmak", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "👨‍👩‍👧 family", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, 42, "a b", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "ΣΊΣΥΦΟΣ", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "a😀b", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "﻿bom", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, 42, "a²b x½ y①", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "aⅠb Ⅻ", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "a𐐀b 𝐀bc", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, "कि ٣٤", -100], "ok": {"$float": "-430500.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, 42, {"$undefined": true}, {"$undefined": true}], "ok": {"$float": "430500000.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, {"$undefined": true}, -7], "ok": {"$float": "-30135.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, {"$undefined": true}, -1], "ok": {"$float": "-4305.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, {"$undefined": true}, 0], "ok": {"$float": "0.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, 42, {"$undefined": true}, 2147483648], "ok": {"$float": "9244917104640.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, {"$undefined": true}, -2147483649], "ok": {"$float": "-9244917108945.0"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, {"$undefined": true}, 9007199254740993], "ok": {"$float": "3.877599279165997e+19"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100.0, 42, {"$undefined": true}, 9223372036854775807], "ok": {"$float": "3.970661661865981e+22"}}
+{"fn": "derivative_pnl", "args": [-2.5, 100, 42, {"$undefined": true}, -9223372036854775808], "ok": {"$float": "-3.970661661865981e+22"}}
+{"fn": "round_money", "args": [1.0], "ok": {"$float": "1.0"}}
+{"fn": "round_money", "args": [-2.5], "ok": {"$float": "-2.0"}}
+{"fn": "round_money", "args": [10.0], "ok": {"$float": "10.0"}}
+{"fn": "round_money", "args": [{"$num": "NaN"}], "ok": {"$num": "NaN"}}
+{"fn": "round_money", "args": [{"$num": "Infinity"}], "error": "InvalidOperation: [<class 'decimal.InvalidOperation'>]"}
+{"fn": "round_money", "args": [{"$num": "-0"}], "ok": {"$num": "-0"}}
+{"fn": "round_money", "args": [0.5], "ok": {"$float": "0.0"}}
+{"fn": "round_money", "args": [-1], "ok": {"$float": "-1.0"}}
+{"fn": "round_money", "args": [1000.0], "ok": {"$float": "1000.0"}}
+{"fn": "round_money", "args": [2.0], "ok": {"$float": "2.0"}}
+{"fn": "round_money", "args": [3.0], "ok": {"$float": "3.0"}}
+{"fn": "round_money", "args": [1000000], "ok": {"$float": "1000000.0"}}
+{"fn": "round_money", "args": [100.0], "ok": {"$float": "100.0"}}
+{"fn": "round_money", "args": [0.0], "ok": {"$float": "0.0"}}
+{"fn": "round_money", "args": [2147483648.0], "ok": {"$float": "2147483648.0"}}
+{"fn": "round_money", "args": [9007199254740992.0], "ok": {"$float": "9007199254740992.0"}}
+{"fn": "round_money", "args": [{"$num": "-Infinity"}], "error": "InvalidOperation: [<class 'decimal.InvalidOperation'>]"}
+{"fn": "round_money", "args": [42.0], "ok": {"$float": "42.0"}}
+{"fn": "round_money", "args": [-7.5], "ok": {"$float": "-8.0"}}
+{"fn": "round_money", "args": [0.1], "ok": {"$float": "0.0"}}
+{"fn": "round_money", "args": [0.30000000000000004], "ok": {"$float": "0.0"}}
+{"fn": "round_money", "args": [1e+21], "ok": {"$float": "1e+21"}}
+{"fn": "round_money", "args": [1e-07], "ok": {"$float": "0.0"}}
+{"fn": "round_money", "args": [5e-324], "ok": {"$float": "0.0"}}
+{"fn": "round_money", "args": [1.7976931348623157e+308], "error": "InvalidOperation: [<class 'decimal.InvalidOperation'>]"}
+{"fn": "derivative_pnl", "args": [1000, 1010, 10], "ok": {"$float": "10000000.0"}}
+{"fn": "derivative_pnl", "args": [1000, 1010, 10, "SHORT"], "ok": {"$float": "-10000000.0"}}
+{"fn": "derivative_pnl", "args": [1010, 1000, 10, "SHORT"], "ok": {"$float": "10000000.0"}}
+{"fn": "round_money", "args": [{"$float": "1000000.0"}], "ok": {"$float": "1000000.0"}}
+{"fn": "round_money", "args": [{"$float": "150000.0"}], "ok": {"$float": "150000.0"}}
+{"fn": "round_money", "args": [{"$float": "100150000.0"}], "ok": {"$float": "100150000.0"}}
+{"fn": "round_money", "args": [{"$float": "200000000.0"}], "ok": {"$float": "200000000.0"}}
+{"fn": "round_money", "args": [{"$float": "250000.0"}], "ok": {"$float": "250000.0"}}
+{"fn": "round_money", "args": [{"$float": "64750000.0"}], "ok": {"$float": "64750000.0"}}
+{"fn": "round_money", "args": [{"$float": "135000000.0"}], "ok": {"$float": "135000000.0"}}
+{"fn": "round_money", "args": [{"$float": "0.0"}], "ok": {"$float": "0.0"}}
+{"fn": "round_money", "args": [{"$float": "199750000.0"}], "ok": {"$float": "199750000.0"}}
+{"fn": "round_money", "args": [{"$float": "252500.0"}], "ok": {"$float": "252500.0"}}
+{"fn": "derivative_pnl", "args": [{"$float": "1000.0"}, {"$float": "1010.0"}, 10, "LONG", 100000], "ok": {"$float": "10000000.0"}}
+{"fn": "round_money", "args": [{"$float": "9747500.0"}], "ok": {"$float": "9747500.0"}}
+{"fn": "round_money", "args": [{"$float": "209497500.0"}], "ok": {"$float": "209497500.0"}}
+{"fn": "round_money", "args": [{"$float": "125000.0"}], "ok": {"$float": "125000.0"}}
+{"fn": "round_money", "args": [{"$float": "132375000.0"}], "ok": {"$float": "132375000.0"}}
+{"fn": "round_money", "args": [{"$float": "67500000.0"}], "ok": {"$float": "67500000.0"}}
+{"fn": "round_money", "args": [{"$float": "199875000.0"}], "ok": {"$float": "199875000.0"}}
+{"fn": "round_money", "args": [{"$float": "125625.0"}], "ok": {"$float": "125625.0"}}
+{"fn": "derivative_pnl", "args": [{"$float": "1000.0"}, {"$float": "1005.0"}, 5, "LONG", 100000], "ok": {"$float": "2500000.0"}}
+{"fn": "round_money", "args": [{"$float": "2374375.0"}], "ok": {"$float": "2374375.0"}}
+{"fn": "round_money", "args": [{"$float": "202249375.0"}], "ok": {"$float": "202249375.0"}}
+{"fn": "round_money", "args": [{"$float": "750.0"}], "ok": {"$float": "750.0"}}
+{"fn": "round_money", "args": [{"$float": "100000000.0"}], "ok": {"$float": "100000000.0"}}
+{"fn": "round_money", "args": [{"$float": "126000.0"}], "ok": {"$float": "126000.0"}}
+{"fn": "derivative_pnl", "args": [{"$float": "1000.0"}, {"$float": "1008.0"}, 5, "LONG", 100000], "ok": {"$float": "4000000.0"}}
+{"fn": "round_money", "args": [{"$float": "3874000.0"}], "ok": {"$float": "3874000.0"}}
+{"fn": "round_money", "args": [{"$float": "203749000.0"}], "ok": {"$float": "203749000.0"}}
+{"fn": "round_money", "args": [{"$float": "50000000.0"}], "ok": {"$float": "50000000.0"}}
+{"fn": "round_money", "args": [{"$float": "3750.0"}], "ok": {"$float": "3750.0"}}
+{"fn": "round_money", "args": [{"$float": "2160.0"}], "ok": {"$float": "2160.0"}}
+{"fn": "round_money", "args": [{"$float": "48557840.0"}], "ok": {"$float": "48557840.0"}}
+{"fn": "round_money", "args": [{"$float": "1470.0"}], "ok": {"$float": "1470.0"}}
+{"fn": "round_money", "args": [{"$float": "47576370.0"}], "ok": {"$float": "47576370.0"}}
+{"fn": "round_money", "args": [{"$float": "30000.0"}], "ok": {"$float": "30000.0"}}
+{"fn": "round_money", "args": [{"$float": "3630.0"}], "ok": {"$float": "3630.0"}}
+{"fn": "round_money", "args": [{"$float": "47606370.0"}], "ok": {"$float": "47606370.0"}}
+{"fn": "round_money", "args": [15884.1], "ok": {"$float": "15884.0"}}
+{"fn": "round_money", "args": [10589.4], "ok": {"$float": "10589.0"}}
+{"fn": "round_money", "args": [{"$float": "562927.0"}], "ok": {"$float": "562927.0"}}
+{"fn": "round_money", "args": [{"$float": "15884.0"}], "ok": {"$float": "15884.0"}}
+{"fn": "round_money", "args": [{"$float": "10589.0"}], "ok": {"$float": "10589.0"}}
+{"fn": "round_money", "args": [{"$float": "3900.0"}], "ok": {"$float": "3900.0"}}
+{"fn": "round_money", "args": [{"$float": "2600.0"}], "ok": {"$float": "2600.0"}}
+{"fn": "round_money", "args": [{"$float": "93500.0"}], "ok": {"$float": "93500.0"}}

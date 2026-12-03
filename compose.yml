@@ -7,13 +7,13 @@ services:
     restart: ${RESTART_POLICY:-unless-stopped}
     ports:
       - "${PORT_BACKEND:-8800}:8000"
-    command: ${BACKEND_COMMAND:-fastapi run --workers 4 app/main.py}
+    command: ${BACKEND_COMMAND:-vistocks-backend serve}
     env_file:
       - .env
     environment:
       FASTAPI_ENV: ${FASTAPI_ENV:-development}
-      PYTHONDONTWRITEBYTECODE: "1"
-      PYTHONUNBUFFERED: "1"
+      RUST_LOG: ${RUST_LOG:-info}
+      RUST_LISTEN_ADDR: 0.0.0.0:8000
       TZ: "Asia/Ho_Chi_Minh"
     build:
       context: .
@@ -24,6 +24,23 @@ services:
         aliases:
           - vistocks-backend
           - vnstock-backend
+
+  worker:
+    image: vistocks-backend:latest
+    container_name: vistocks-worker
+    restart: ${RESTART_POLICY:-unless-stopped}
+    command: vistocks-backend worker
+    env_file:
+      - .env
+    environment:
+      FASTAPI_ENV: ${FASTAPI_ENV:-development}
+      RUST_LOG: ${RUST_LOG:-info}
+      TZ: "Asia/Ho_Chi_Minh"
+    depends_on:
+      - backend
+    networks:
+      vistocks-network: {}
+      sanauto-production-net: {}
 
   frontend:
     image: vistocks-frontend:latest

@@ -1,0 +1,47 @@
+{"fn": "derivative_pnl", "args": [1000, 1010, 10]}
+{"fn": "derivative_pnl", "args": [1000, 1010, 10, "SHORT"]}
+{"fn": "derivative_pnl", "args": [1010, 1000, 10, "SHORT"]}
+{"fn": "round_money", "args": [{"$float": "1000000.0"}]}
+{"fn": "round_money", "args": [{"$float": "150000.0"}]}
+{"fn": "round_money", "args": [{"$float": "100150000.0"}]}
+{"fn": "round_money", "args": [{"$float": "200000000.0"}]}
+{"fn": "round_money", "args": [{"$float": "250000.0"}]}
+{"fn": "round_money", "args": [{"$float": "64750000.0"}]}
+{"fn": "round_money", "args": [{"$float": "135000000.0"}]}
+{"fn": "round_money", "args": [{"$float": "0.0"}]}
+{"fn": "round_money", "args": [{"$float": "199750000.0"}]}
+{"fn": "round_money", "args": [{"$float": "252500.0"}]}
+{"fn": "derivative_pnl", "args": [{"$float": "1000.0"}, {"$float": "1010.0"}, 10, "LONG", 100000]}
+{"fn": "round_money", "args": [{"$float": "9747500.0"}]}
+{"fn": "round_money", "args": [{"$float": "209497500.0"}]}
+{"fn": "round_money", "args": [{"$float": "125000.0"}]}
+{"fn": "round_money", "args": [{"$float": "132375000.0"}]}
+{"fn": "round_money", "args": [{"$float": "67500000.0"}]}
+{"fn": "round_money", "args": [{"$float": "199875000.0"}]}
+{"fn": "round_money", "args": [{"$float": "125625.0"}]}
+{"fn": "derivative_pnl", "args": [{"$float": "1000.0"}, {"$float": "1005.0"}, 5, "LONG", 100000]}
+{"fn": "round_money", "args": [{"$float": "2374375.0"}]}
+{"fn": "round_money", "args": [{"$float": "202249375.0"}]}
+{"fn": "round_money", "args": [{"$float": "750.0"}]}
+{"fn": "round_money", "args": [{"$float": "100000000.0"}]}
+{"fn": "round_money", "args": [{"$float": "126000.0"}]}
+{"fn": "derivative_pnl", "args": [{"$float": "1000.0"}, {"$float": "1008.0"}, 5, "LONG", 100000]}
+{"fn": "round_money", "args": [{"$float": "3874000.0"}]}
+{"fn": "round_money", "args": [{"$float": "203749000.0"}]}
+{"fn": "round_money", "args": [{"$float": "50000000.0"}]}
+{"fn": "round_money", "args": [{"$float": "3750.0"}]}
+{"fn": "round_money", "args": [{"$float": "2160.0"}]}
+{"fn": "round_money", "args": [{"$float": "48557840.0"}]}
+{"fn": "round_money", "args": [{"$float": "1470.0"}]}
+{"fn": "round_money", "args": [{"$float": "47576370.0"}]}
+{"fn": "round_money", "args": [{"$float": "30000.0"}]}
+{"fn": "round_money", "args": [{"$float": "3630.0"}]}
+{"fn": "round_money", "args": [{"$float": "47606370.0"}]}
+{"fn": "round_money", "args": [15884.1]}
+{"fn": "round_money", "args": [10589.4]}
+{"fn": "round_money", "args": [{"$float": "562927.0"}]}
+{"fn": "round_money", "args": [{"$float": "15884.0"}]}
+{"fn": "round_money", "args": [{"$float": "10589.0"}]}
+{"fn": "round_money", "args": [{"$float": "3900.0"}]}
+{"fn": "round_money", "args": [{"$float": "2600.0"}]}
+{"fn": "round_money", "args": [{"$float": "93500.0"}]}

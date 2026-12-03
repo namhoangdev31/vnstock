@@ -1,0 +1,12 @@
+{"fn": "calculate_required_margin", "args": [1, {"$float": "1000.0"}, 0.17]}
+{"fn": "calculate_unrealized_pnl", "args": ["LONG", 1, {"$float": "1000.0"}, {"$float": "1010.0"}]}
+{"fn": "calculate_unrealized_pnl", "args": ["SHORT", 1, {"$float": "1000.0"}, {"$float": "1010.0"}]}
+{"fn": "calculate_unrealized_pnl", "args": ["SHORT", 1, {"$float": "1010.0"}, {"$float": "1000.0"}]}
+{"fn": "calculate_unrealized_pnl", "args": ["INVALID", 1, {"$float": "1000.0"}, {"$float": "1010.0"}]}
+{"fn": "check_margin_status", "args": [{"$float": "20000000.0"}, {"$float": "100000000.0"}]}
+{"fn": "check_margin_status", "args": [{"$float": "13000000.0"}, {"$float": "100000000.0"}]}
+{"fn": "check_margin_status", "args": [{"$float": "12000000.0"}, {"$float": "100000000.0"}]}
+{"fn": "check_margin_status", "args": [{"$float": "9000000.0"}, {"$float": "100000000.0"}]}
+{"fn": "check_margin_status", "args": [{"$float": "5000000.0"}, {"$float": "100000000.0"}]}
+{"fn": "check_margin_status", "args": [{"$float": "50000000.0"}, {"$float": "0.0"}]}
+{"fn": "total_derivative_position_value", "args": [[]]}

@@ -1,7 +1,6 @@
-# Python
-__pycache__
-app.egg-info
-*.pyc
+target
+rust
+*.rs.bk
 .mypy_cache
 .coverage
 htmlcov
